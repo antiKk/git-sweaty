@@ -5185,5 +5185,18 @@
     "start_date_local": "2026-12-27T14:48:10",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 8018.6298828125,
+    "elevation_gain": 88.0,
+    "id": "25519352206",
+    "moving_time": 3329.5669860839844,
+    "name": "Gold Coast - Base",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-27T19:32:46",
+    "type": "Run",
+    "year": 2026
   }
 ]
