@@ -5172,5 +5172,18 @@
     "start_date_local": "2026-12-27T10:25:04",
     "type": "MountainBikeRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25517266157",
+    "moving_time": 840.0,
+    "name": "Total Body Circuit 2",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-27T14:48:10",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
