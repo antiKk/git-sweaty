@@ -1,0 +1,13 @@
+{
+  "activity_scope": {
+    "exclude_types": [],
+    "include_all_types": true
+  },
+  "after": 0,
+  "completed": true,
+  "last_run_utc": "2026-12-27T02:46:48.779243+00:00",
+  "newest_seen_ts": 1798331104,
+  "next_offset": null,
+  "oldest_seen_ts": 1344110528,
+  "rate_limited": false
+}

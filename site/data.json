@@ -1,0 +1,7126 @@
+{
+  "activities": [
+    {
+      "date": "2012-08-05",
+      "hour": 6,
+      "name": "Brisbane 21k",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/22186966978",
+      "year": 2012
+    },
+    {
+      "date": "2025-02-24",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18362275190",
+      "year": 2025
+    },
+    {
+      "date": "2025-02-25",
+      "hour": 11,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18368841529",
+      "year": 2025
+    },
+    {
+      "date": "2025-02-25",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18371237751",
+      "year": 2025
+    },
+    {
+      "date": "2025-02-26",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18380954895",
+      "year": 2025
+    },
+    {
+      "date": "2025-02-27",
+      "hour": 17,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18389159452",
+      "year": 2025
+    },
+    {
+      "date": "2025-02-28",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/18398505456",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-01",
+      "hour": 8,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18404093928",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-02",
+      "hour": 9,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18413475651",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-02",
+      "hour": 18,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/18415600673",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-03",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/18425216554",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-04",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18434770979",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-13",
+      "hour": 17,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18519317032",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-14",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18528375358",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-15",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18537121813",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-16",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18546127517",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-17",
+      "hour": 18,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/18554846049",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-18",
+      "hour": 20,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/18564566792",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-20",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18584841409",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-22",
+      "hour": 20,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/18602649118",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-23",
+      "hour": 10,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18609301076",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-23",
+      "hour": 14,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18609930088",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-23",
+      "hour": 18,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18611558868",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-24",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18621513264",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-25",
+      "hour": 11,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18628677043",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-25",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18630950349",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-26",
+      "hour": 18,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18640619743",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-27",
+      "hour": 11,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18648449191",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-27",
+      "hour": 18,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18650194311",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-28",
+      "hour": 21,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18660982219",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-29",
+      "hour": 12,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18666628885",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-29",
+      "hour": 21,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18669700645",
+      "year": 2025
+    },
+    {
+      "date": "2025-03-30",
+      "hour": 9,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18675240348",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-01",
+      "hour": 11,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18694953586",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-01",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/18697161441",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-02",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/18707496742",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-03",
+      "hour": 11,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18715150551",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-04",
+      "hour": 9,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18724468377",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-05",
+      "hour": 9,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18733397644",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-05",
+      "hour": 17,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18735077490",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-06",
+      "hour": 9,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18742989429",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-06",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18747331245",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-08",
+      "hour": 12,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18763196217",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-08",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18765929259",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-09",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18776247170",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-10",
+      "hour": 11,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18784498982",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-10",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18786642884",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-19",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18871534105",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-20",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18881728123",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-21",
+      "hour": 21,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/18891109076",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-22",
+      "hour": 12,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18897615579",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-22",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18900713926",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-23",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18910145973",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-24",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18920584748",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-26",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/18939027335",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-27",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18949428917",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-28",
+      "hour": 18,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18958731534",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-29",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/18970589835",
+      "year": 2025
+    },
+    {
+      "date": "2025-04-30",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/18979816234",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-02",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19002125297",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-03",
+      "hour": 13,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19008293824",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-04",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19020806817",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-06",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19040095165",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-11",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19090241150",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-12",
+      "hour": 18,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19099193005",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-14",
+      "hour": 21,
+      "name": "Gold Coast - Benchmark Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19121311290",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-15",
+      "hour": 20,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19131651304",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-18",
+      "hour": 19,
+      "name": "Gold Coast - Walk/Run Repeats",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19159569467",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-19",
+      "hour": 18,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19169401179",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-20",
+      "hour": 19,
+      "name": "Gold Coast - Walk/Run Repeats",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19179671621",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-21",
+      "hour": 19,
+      "name": "Gold Coast - Walk/Run Repeats",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19190397934",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-22",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19200639535",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-23",
+      "hour": 19,
+      "name": "Gold Coast - Walk/Run Repeats",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19209680194",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-24",
+      "hour": 18,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19218654989",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-25",
+      "hour": 18,
+      "name": "Gold Coast - Walk/Run Repeats",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19228003889",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-26",
+      "hour": 18,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19237871106",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-27",
+      "hour": 18,
+      "name": "Gold Coast - Walk/Run Repeats",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19247574897",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-28",
+      "hour": 14,
+      "name": "Relax and Focus",
+      "subtype": "breathwork",
+      "type": "breathwork",
+      "url": "https://connect.garmin.com/modern/activity/19256023123",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-28",
+      "hour": 18,
+      "name": "Gold Coast - Walk/Run Repeats",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19257393429",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-29",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19267954109",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-01",
+      "hour": 15,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19295765227",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-02",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19308054290",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-03",
+      "hour": 19,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19317414905",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-04",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19328584147",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-05",
+      "hour": 19,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19338696290",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-09",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19377470977",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-10",
+      "hour": 20,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19387916203",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-11",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19398423574",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-16",
+      "hour": 19,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19447791126",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-17",
+      "hour": 20,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19458702118",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-18",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19469122535",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-20",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19489876631",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-23",
+      "hour": 19,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19518650814",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-29",
+      "hour": 19,
+      "name": "Sunshine Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19577828073",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-01",
+      "hour": 18,
+      "name": "Sunshine Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19597570690",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-02",
+      "hour": 18,
+      "name": "Sunshine Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19607752218",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-03",
+      "hour": 20,
+      "name": "Sunshine Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19618427509",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-04",
+      "hour": 19,
+      "name": "Sunshine Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19627935247",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-05",
+      "hour": 14,
+      "name": "Sunshine Coast Hiking",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/19635812024",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-07",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19657123652",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-08",
+      "hour": 19,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19667155356",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-11",
+      "hour": 20,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19698928278",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-11",
+      "hour": 21,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19698928666",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-12",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19703850198",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-14",
+      "hour": 19,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19728344284",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-15",
+      "hour": 19,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19738824038",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-17",
+      "hour": 20,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19760795609",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-20",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/19790668673",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-21",
+      "hour": 19,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19800446340",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-25",
+      "hour": 19,
+      "name": "Gold Coast - Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19842840169",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-26",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19848263428",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-27",
+      "hour": 20,
+      "name": "Gold Coast - Benchmark Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19862420632",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-28",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19872015325",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-29",
+      "hour": 20,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19882857665",
+      "year": 2025
+    },
+    {
+      "date": "2025-07-31",
+      "hour": 20,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19904464668",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-02",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19920218118",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-03",
+      "hour": 20,
+      "name": "Gold Coast - Run Walk Run\u00ae",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19935334067",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-05",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19956427109",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-08",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/19990135084",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-14",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20055553132",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-17",
+      "hour": 19,
+      "name": "Gold Coast - Magic Half-Mile",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20085892375",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-18",
+      "hour": 20,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20096354255",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-21",
+      "hour": 20,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20129310646",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-22",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/20139470745",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-23",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20145338042",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-24",
+      "hour": 15,
+      "name": "Gold Coast - Run Walk Run\u00ae",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20157925263",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-25",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/20170933097",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-26",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20181421079",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-28",
+      "hour": 21,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20204440716",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-01",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/20243824523",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-04",
+      "hour": 20,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20277038317",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-06",
+      "hour": 9,
+      "name": "Brisbane Hiking",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/20294048027",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-06",
+      "hour": 12,
+      "name": "Brisbane Hiking",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/20294907523",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-07",
+      "hour": 8,
+      "name": "Brisbane Hiking",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/20304881253",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-09",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20329224001",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-11",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20350378829",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-16",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20401759983",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-20",
+      "hour": 6,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20439081101",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-21",
+      "hour": 16,
+      "name": "Gold Coast - Run Walk Run\u00ae",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20452064180",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-27",
+      "hour": 6,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20509777475",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-28",
+      "hour": 15,
+      "name": "Gold Coast - Magic Half-Mile",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20522041094",
+      "year": 2025
+    },
+    {
+      "date": "2025-10-02",
+      "hour": 20,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20565854714",
+      "year": 2025
+    },
+    {
+      "date": "2025-10-04",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20580815215",
+      "year": 2025
+    },
+    {
+      "date": "2025-10-07",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20614149863",
+      "year": 2025
+    },
+    {
+      "date": "2025-10-11",
+      "hour": 7,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20650222428",
+      "year": 2025
+    },
+    {
+      "date": "2025-10-12",
+      "hour": 19,
+      "name": "Gold Coast - Magic Half-Mile",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20665164224",
+      "year": 2025
+    },
+    {
+      "date": "2025-10-14",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20684396482",
+      "year": 2025
+    },
+    {
+      "date": "2025-10-16",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20704913122",
+      "year": 2025
+    },
+    {
+      "date": "2025-10-18",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20720143602",
+      "year": 2025
+    },
+    {
+      "date": "2025-10-18",
+      "hour": 18,
+      "name": "Chill run with Eli",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20723835148",
+      "year": 2025
+    },
+    {
+      "date": "2025-10-19",
+      "hour": 18,
+      "name": "Gold Coast - Run Walk Run\u00ae",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20734607353",
+      "year": 2025
+    },
+    {
+      "date": "2025-10-25",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20787241502",
+      "year": 2025
+    },
+    {
+      "date": "2025-10-30",
+      "hour": 20,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20839703418",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-01",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20853462770",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-02",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20867155549",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-04",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20887003520",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-06",
+      "hour": 20,
+      "name": "Gold Coast - Magic Half-Mile",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20908219072",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-08",
+      "hour": 7,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20922744684",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-09",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20935866822",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-11",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout with Eli",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20955426249",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-13",
+      "hour": 19,
+      "name": "Gold Coast - Magic Half-Mile",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20976063617",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-15",
+      "hour": 6,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/20990130462",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-16",
+      "hour": 21,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21004605628",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-18",
+      "hour": 20,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21022076127",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-20",
+      "hour": 20,
+      "name": "Gold Coast - Magic Half-Mile",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21041418024",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-22",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21054607897",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-25",
+      "hour": 19,
+      "name": "Gold Coast - Drill Workout",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21085026158",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-27",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21104169167",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-28",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21112166422",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-29",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21117138041",
+      "year": 2025
+    },
+    {
+      "date": "2025-11-30",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21128869982",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-01",
+      "hour": 20,
+      "name": "Gold Coast - Sprint",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21138167612",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-02",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21147135979",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-03",
+      "hour": 19,
+      "name": "Gold Coast - Tempo",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21156662363",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-05",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21174353229",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-06",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21179080285",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-07",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21192129388",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-09",
+      "hour": 20,
+      "name": "Gold Coast - Anaerobic",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21209568154",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-10",
+      "hour": 18,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21218152791",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-11",
+      "hour": 18,
+      "name": "Gold Coast - Tempo",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21227434898",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-14",
+      "hour": 19,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21253585848",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-15",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21261564721",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-16",
+      "hour": 19,
+      "name": "Gold Coast - Threshold",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21270278258",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-17",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21279759307",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-20",
+      "hour": 8,
+      "name": "Warrie Circuit",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/21302838389",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-21",
+      "hour": 13,
+      "name": "Pine Ridge Conservation Park",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/21311104410",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-21",
+      "hour": 19,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21312774814",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-22",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21321819593",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-27",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21358816408",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-27",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21362050153",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-28",
+      "hour": 13,
+      "name": "Koala, Jabiru, and Melaleuca track loop",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/21370036217",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-29",
+      "hour": 13,
+      "name": "Nerang National Park Northern Loop",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/21379678435",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-29",
+      "hour": 19,
+      "name": "Gold Coast - Threshold",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21380906117",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-30",
+      "hour": 10,
+      "name": "Nerang National Park Northern Loop Extended",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/21388683214",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-30",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21390702713",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-31",
+      "hour": 9,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21397561715",
+      "year": 2025
+    },
+    {
+      "date": "2026-01-01",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21406422272",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-03",
+      "hour": 7,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21424277623",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-04",
+      "hour": 9,
+      "name": "Gold Coast Hiking",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/21435620376",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-04",
+      "hour": 20,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21438840750",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-05",
+      "hour": 19,
+      "name": "Gold Coast - Recovery",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21448204971",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-10",
+      "hour": 7,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21495679960",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-10",
+      "hour": 19,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21500006885",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-11",
+      "hour": 18,
+      "name": "Gold Coast - Recovery",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21509125846",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-12",
+      "hour": 19,
+      "name": "Gold Coast - Sprint",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21520428755",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-13",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/21530019609",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-15",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21553557820",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-16",
+      "hour": 20,
+      "name": "Gold Coast - Anaerobic",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21563974546",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-17",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21569616523",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-19",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/21595176450",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-20",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21605867644",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-21",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21617127937",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-22",
+      "hour": 16,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/21626926041",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-24",
+      "hour": 6,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21643943035",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-26",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21668313459",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-27",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21677815317",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-29",
+      "hour": 20,
+      "name": "Gold Coast - VO2 Max",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21699568070",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-31",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21714267396",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-03",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21749066693",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-04",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21759758026",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-05",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21771050809",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-06",
+      "hour": 19,
+      "name": "Gold Coast - Recovery",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21780729017",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-07",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21786567127",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-10",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21822568215",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-11",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21832993440",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-14",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21859335682",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-15",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21873365787",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-16",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21884001426",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-17",
+      "hour": 19,
+      "name": "Gold Coast - VO2 Max",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21894013550",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-18",
+      "hour": 18,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21904728452",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-19",
+      "hour": 20,
+      "name": "Gold Coast - Recovery",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21915778604",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-21",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21931702810",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-22",
+      "hour": 20,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21947019667",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-23",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21956765320",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-24",
+      "hour": 18,
+      "name": "Gold Coast - Sprints",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21967287072",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-26",
+      "hour": 20,
+      "name": "Gold Coast - Tempo",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/21990697172",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-27",
+      "hour": 18,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22000810881",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-28",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22007315333",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-01",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22023688770",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-02",
+      "hour": 19,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22033554895",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-07",
+      "hour": 7,
+      "name": "Paradise Point Parkwalk",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/22085575244",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-10",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22124133311",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-11",
+      "hour": 18,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22135718618",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-12",
+      "hour": 19,
+      "name": "Gold Coast - Recovery",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22147223385",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-13",
+      "hour": 19,
+      "name": "Gold Coast - Threshold",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22157723556",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-14",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22163982956",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-15",
+      "hour": 19,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22179897790",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-19",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22224234868",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-21",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22242142273",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-22",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22257726178",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-23",
+      "hour": 20,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22269985521",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-24",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22281441327",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-26",
+      "hour": 20,
+      "name": "Gold Coast - Tempo",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22304370201",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-28",
+      "hour": 6,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22320344279",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-28",
+      "hour": 16,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/22322821175",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-02",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22381623762",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-05",
+      "hour": 17,
+      "name": "Uralla - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22412940914",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-06",
+      "hour": 19,
+      "name": "Uralla - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22424541890",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-07",
+      "hour": 9,
+      "name": "Cathedral Rock Summit Walk",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/22434170447",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-07",
+      "hour": 12,
+      "name": "Ebor Falls Track",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/22434370513",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-07",
+      "hour": 13,
+      "name": "Wollomombi Falls - Chester Viewpoint",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/22434765911",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-11",
+      "hour": 8,
+      "name": "Constellations of the South Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22481762591",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-12",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22498243039",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-16",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/22543831043",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-18",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22563496417",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-19",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22580893038",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-21",
+      "hour": 19,
+      "name": "Gold Coast - VO2 Max",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22603787304",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-23",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22628817523",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-27",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22675261891",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-29",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22700169440",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-02",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22730769669",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-03",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22747919510",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-04",
+      "hour": 20,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22759377800",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-05",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22770990213",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-06",
+      "hour": 20,
+      "name": "Gold Coast - Recovery",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22783182536",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-07",
+      "hour": 20,
+      "name": "Gold Coast - VO2 Max",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22795254354",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-09",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22813135507",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-16",
+      "hour": 6,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22894136066",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-19",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22933380891",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-20",
+      "hour": 18,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22945427824",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-21",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22958253356",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-23",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22976162349",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-24",
+      "hour": 13,
+      "name": "Spartan Sprint",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/22990621976",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-24",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/22993113995",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-26",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/23015706778",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-06",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23149359148",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-07",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23160828194",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-08",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23173879650",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-14",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23244376942",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-15",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23255884000",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-20",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23310356731",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-21",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23326988718",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-22",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23338060766",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-23",
+      "hour": 15,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/23348075012",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-27",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23389845275",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-28",
+      "hour": 13,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23402457567",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-29",
+      "hour": 16,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23414632327",
+      "year": 2026
+    },
+    {
+      "date": "2026-06-30",
+      "hour": 15,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/23426005829",
+      "year": 2026
+    },
+    {
+      "date": "2026-07-04",
+      "hour": 9,
+      "name": "Gold Coast - ASICS Gold Coast Marathon (Southern Cross Universi",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23470554752",
+      "year": 2026
+    },
+    {
+      "date": "2026-07-13",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23579832937",
+      "year": 2026
+    },
+    {
+      "date": "2026-07-14",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23592392861",
+      "year": 2026
+    },
+    {
+      "date": "2026-07-18",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23635103031",
+      "year": 2026
+    },
+    {
+      "date": "2026-07-19",
+      "hour": 17,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23650154578",
+      "year": 2026
+    },
+    {
+      "date": "2026-07-20",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23662836386",
+      "year": 2026
+    },
+    {
+      "date": "2026-07-25",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23719870610",
+      "year": 2026
+    },
+    {
+      "date": "2026-07-28",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/23759181589",
+      "year": 2026
+    },
+    {
+      "date": "2026-07-30",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23787424030",
+      "year": 2026
+    },
+    {
+      "date": "2026-07-31",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23798699084",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-01",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23805151564",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-03",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23834054060",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-04",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/23845089308",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-08",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23892217868",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-09",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23909191760",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-10",
+      "hour": 20,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23921437189",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-11",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/23932285554",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-13",
+      "hour": 18,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23959770924",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-15",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23979018540",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-16",
+      "hour": 14,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/23993367214",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-18",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/24018991057",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-20",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24047151992",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-21",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24058854454",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-22",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24065477358",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-23",
+      "hour": 19,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24082803563",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-24",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/24094775251",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-25",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/24106239335",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-26",
+      "hour": 19,
+      "name": "Gold Coast - Recovery",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24121456209",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-27",
+      "hour": 19,
+      "name": "Gold Coast - Threshold",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24134373236",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-29",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24152898056",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-30",
+      "hour": 20,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24171188764",
+      "year": 2026
+    },
+    {
+      "date": "2026-08-31",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24181887487",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-01",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/24192919924",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-03",
+      "hour": 18,
+      "name": "Gold Coast - Tempo",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24220530118",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-04",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24233773049",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-05",
+      "hour": 6,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24239646030",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-08",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/24280119555",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-12",
+      "hour": 9,
+      "name": "Steamers and Mt Superbus Loop - Day 1",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/24330181939",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-13",
+      "hour": 8,
+      "name": "Steamers and Mt Superbus Loop - Day 2",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/24342883397",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-21",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/24441250180",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-23",
+      "hour": 19,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/24467419149",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-25",
+      "hour": 9,
+      "name": "Gold Coast Hiking",
+      "subtype": "hiking",
+      "type": "Hike",
+      "url": "https://connect.garmin.com/modern/activity/24488662703",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-27",
+      "hour": 8,
+      "name": "Gold Coast Kayaking",
+      "subtype": "kayaking_v2",
+      "type": "kayaking_v2",
+      "url": "https://connect.garmin.com/modern/activity/24511392031",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-03",
+      "hour": 6,
+      "name": "Hervey Bay Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24582951956",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-04",
+      "hour": 13,
+      "name": "Hervey Bay Kayaking",
+      "subtype": "kayaking_v2",
+      "type": "kayaking_v2",
+      "url": "https://connect.garmin.com/modern/activity/24597278215",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-04",
+      "hour": 19,
+      "name": "Hervey Bay Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24600733236",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-06",
+      "hour": 20,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24624747873",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-08",
+      "hour": 17,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24648589699",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-09",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24661252227",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-10",
+      "hour": 7,
+      "name": "Main Beach Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24667243276",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-13",
+      "hour": 19,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24707021278",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-14",
+      "hour": 18,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24718830435",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-15",
+      "hour": 18,
+      "name": "Pre-Run Activation 3",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/24730526809",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-15",
+      "hour": 18,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24730872795",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-16",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24743334811",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-17",
+      "hour": 7,
+      "name": "Tamborine Mountain Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24749452266",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-18",
+      "hour": 11,
+      "name": "Core Stability 4",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/24762244171",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-19",
+      "hour": 17,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24775940061",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-20",
+      "hour": 17,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24787625279",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-22",
+      "hour": 17,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24811354650",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-22",
+      "hour": 20,
+      "name": "Total Body Circuit 1",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/24812617772",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-24",
+      "hour": 7,
+      "name": "Coomera Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24829337824",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-25",
+      "hour": 19,
+      "name": "Pre-Run Activation 1",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/24844082569",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-25",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24844912017",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-27",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/24865499920",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-29",
+      "hour": 19,
+      "name": "Total Body Circuit 2",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/24890837810",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-29",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24891259256",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-30",
+      "hour": 20,
+      "name": "Gold Coast - Threshold",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24903419354",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-31",
+      "hour": 7,
+      "name": "Meadowbrook Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24909537699",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-01",
+      "hour": 6,
+      "name": "Franks says it\u2019ll only be 10k",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/24922180103",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-03",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/24947965828",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-04",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24961446097",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-04",
+      "hour": 21,
+      "name": "Core Stability 4",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/24962425587",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-05",
+      "hour": 19,
+      "name": "Gold Coast - Sprint",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24973516042",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-07",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/24990840005",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-10",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25029431082",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-11",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25041153544",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-11",
+      "hour": 21,
+      "name": "Total Body Circuit 1",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/25041779074",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-14",
+      "hour": 7,
+      "name": "Scribbly Gum Parkrun",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/25069439590",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-18",
+      "hour": 19,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25118269213",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-21",
+      "hour": 6,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25145697234",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-22",
+      "hour": 8,
+      "name": "Gold Coast Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/25157105622",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-24",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/25180770557",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25219418039",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-30",
+      "hour": 20,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25243637403",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/25253132537",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 6,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25293427891",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/25317010625",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25341012363",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25351125370",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 6,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25366466830",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 21,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25381964267",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/25399913951",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 20,
+      "name": "Gold Coast - Base",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25422990403",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 6,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25437711250",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 18,
+      "name": "Gold Coast - Long Run",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25450967529",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 16,
+      "name": "Gold Coast Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/25469764622",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 9,
+      "name": "Gold Coast Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25497914194",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25505058341",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 10,
+      "name": "Gold Coast Mountain Biking",
+      "subtype": "mountain_biking",
+      "type": "MountainBikeRide",
+      "url": "https://connect.garmin.com/modern/activity/25516752020",
+      "year": 2026
+    }
+  ],
+  "aggregates": {
+    "2012": {
+      "Walk": {
+        "2012-08-05": {
+          "activity_ids": [
+            "22186966978"
+          ],
+          "count": 1,
+          "distance": 21564.124804874344,
+          "elevation_gain": 255.43019890785217,
+          "moving_time": 10158.0
+        }
+      }
+    },
+    "2025": {
+      "Hike": {
+        "2025-07-05": {
+          "activity_ids": [
+            "19635812024"
+          ],
+          "count": 1,
+          "distance": 3630.989990234375,
+          "elevation_gain": 207.07977294921875,
+          "moving_time": 2784.0
+        },
+        "2025-09-06": {
+          "activity_ids": [
+            "20294048027",
+            "20294907523"
+          ],
+          "count": 2,
+          "distance": 16879.60009765625,
+          "elevation_gain": 407.18206787109375,
+          "moving_time": 11176.0
+        },
+        "2025-09-07": {
+          "activity_ids": [
+            "20304881253"
+          ],
+          "count": 1,
+          "distance": 10043.83984375,
+          "elevation_gain": 181.96612548828125,
+          "moving_time": 9165.0
+        },
+        "2025-12-20": {
+          "activity_ids": [
+            "21302838389"
+          ],
+          "count": 1,
+          "distance": 14915.48046875,
+          "elevation_gain": 513.0,
+          "moving_time": 10721.0
+        },
+        "2025-12-28": {
+          "activity_ids": [
+            "21370036217"
+          ],
+          "count": 1,
+          "distance": 9237.650390625,
+          "elevation_gain": 32.0,
+          "moving_time": 6050.0
+        },
+        "2025-12-29": {
+          "activity_ids": [
+            "21379678435"
+          ],
+          "count": 1,
+          "distance": 7359.6201171875,
+          "elevation_gain": 272.0,
+          "moving_time": 6062.0
+        },
+        "2025-12-30": {
+          "activity_ids": [
+            "21388683214"
+          ],
+          "count": 1,
+          "distance": 9860.2099609375,
+          "elevation_gain": 366.0,
+          "moving_time": 6439.0
+        }
+      },
+      "Run": {
+        "2025-02-28": {
+          "activity_ids": [
+            "18398505456"
+          ],
+          "count": 1,
+          "distance": 5930.66015625,
+          "elevation_gain": 91.89512634277344,
+          "moving_time": 2715.47998046875
+        },
+        "2025-03-02": {
+          "activity_ids": [
+            "18415600673"
+          ],
+          "count": 1,
+          "distance": 5963.10009765625,
+          "elevation_gain": 87.1759033203125,
+          "moving_time": 3127.0
+        },
+        "2025-03-03": {
+          "activity_ids": [
+            "18425216554"
+          ],
+          "count": 1,
+          "distance": 5945.7099609375,
+          "elevation_gain": 96.43676376342773,
+          "moving_time": 3196.0
+        },
+        "2025-03-17": {
+          "activity_ids": [
+            "18554846049"
+          ],
+          "count": 1,
+          "distance": 5967.31005859375,
+          "elevation_gain": 89.55217742919922,
+          "moving_time": 3029.0
+        },
+        "2025-03-18": {
+          "activity_ids": [
+            "18564566792"
+          ],
+          "count": 1,
+          "distance": 5939.02978515625,
+          "elevation_gain": 97.50812911987305,
+          "moving_time": 2606.0
+        },
+        "2025-03-22": {
+          "activity_ids": [
+            "18602649118"
+          ],
+          "count": 1,
+          "distance": 5956.52001953125,
+          "elevation_gain": 88.44721794128418,
+          "moving_time": 2492.0
+        },
+        "2025-04-01": {
+          "activity_ids": [
+            "18697161441"
+          ],
+          "count": 1,
+          "distance": 5994.759765625,
+          "elevation_gain": 81.9941577911377,
+          "moving_time": 2798.0
+        },
+        "2025-04-02": {
+          "activity_ids": [
+            "18707496742"
+          ],
+          "count": 1,
+          "distance": 5965.7900390625,
+          "elevation_gain": 89.7880916595459,
+          "moving_time": 3418.9650268554688
+        },
+        "2025-04-21": {
+          "activity_ids": [
+            "18891109076"
+          ],
+          "count": 1,
+          "distance": 5962.02001953125,
+          "elevation_gain": 78.59043884277344,
+          "moving_time": 2866.925994873047
+        },
+        "2025-04-26": {
+          "activity_ids": [
+            "18939027335"
+          ],
+          "count": 1,
+          "distance": 5959.72021484375,
+          "elevation_gain": 91.98001480102539,
+          "moving_time": 2762.227996826172
+        },
+        "2025-04-30": {
+          "activity_ids": [
+            "18979816234"
+          ],
+          "count": 1,
+          "distance": 5947.2001953125,
+          "elevation_gain": 76.58307838439941,
+          "moving_time": 3316.251983642578
+        },
+        "2025-05-06": {
+          "activity_ids": [
+            "19040095165"
+          ],
+          "count": 1,
+          "distance": 5956.10986328125,
+          "elevation_gain": 91.39972496032715,
+          "moving_time": 3265.0670471191406
+        },
+        "2025-05-14": {
+          "activity_ids": [
+            "19121311290"
+          ],
+          "count": 1,
+          "distance": 1337.1600341796875,
+          "elevation_gain": 7.263362884521484,
+          "moving_time": 550.8690004348755
+        },
+        "2025-05-18": {
+          "activity_ids": [
+            "19159569467"
+          ],
+          "count": 1,
+          "distance": 3562.35009765625,
+          "elevation_gain": 29.42547607421875,
+          "moving_time": 1565.0
+        },
+        "2025-05-19": {
+          "activity_ids": [
+            "19169401179"
+          ],
+          "count": 1,
+          "distance": 5958.68994140625,
+          "elevation_gain": 89.76227760314941,
+          "moving_time": 3044.6929931640625
+        },
+        "2025-05-20": {
+          "activity_ids": [
+            "19179671621"
+          ],
+          "count": 1,
+          "distance": 3446.110107421875,
+          "elevation_gain": 16.906230926513672,
+          "moving_time": 1385.5040001869202
+        },
+        "2025-05-21": {
+          "activity_ids": [
+            "19190397934"
+          ],
+          "count": 1,
+          "distance": 3230.419921875,
+          "elevation_gain": 10.121051788330078,
+          "moving_time": 1206.0
+        },
+        "2025-05-23": {
+          "activity_ids": [
+            "19209680194"
+          ],
+          "count": 1,
+          "distance": 5387.33984375,
+          "elevation_gain": 73.15594673156738,
+          "moving_time": 2278.6269874572754
+        },
+        "2025-05-25": {
+          "activity_ids": [
+            "19228003889"
+          ],
+          "count": 1,
+          "distance": 4979.64013671875,
+          "elevation_gain": 71.81553268432617,
+          "moving_time": 1917.0
+        },
+        "2025-05-27": {
+          "activity_ids": [
+            "19247574897"
+          ],
+          "count": 1,
+          "distance": 4266.89013671875,
+          "elevation_gain": 48.57185745239258,
+          "moving_time": 1736.6189994812012
+        },
+        "2025-05-28": {
+          "activity_ids": [
+            "19257393429"
+          ],
+          "count": 1,
+          "distance": 4086.590087890625,
+          "elevation_gain": 37.96438980102539,
+          "moving_time": 1557.8330154418945
+        },
+        "2025-06-01": {
+          "activity_ids": [
+            "19295765227"
+          ],
+          "count": 1,
+          "distance": 2821.199951171875,
+          "elevation_gain": 9.376753211021423,
+          "moving_time": 1023.4079895019531
+        },
+        "2025-06-03": {
+          "activity_ids": [
+            "19317414905"
+          ],
+          "count": 1,
+          "distance": 2049.300048828125,
+          "elevation_gain": 8.51064682006836,
+          "moving_time": 776.3049926757812
+        },
+        "2025-06-05": {
+          "activity_ids": [
+            "19338696290"
+          ],
+          "count": 1,
+          "distance": 3062.639892578125,
+          "elevation_gain": 20.216636657714844,
+          "moving_time": 1120.4449768066406
+        },
+        "2025-06-10": {
+          "activity_ids": [
+            "19387916203"
+          ],
+          "count": 1,
+          "distance": 2991.5,
+          "elevation_gain": 14.954462051391602,
+          "moving_time": 1114.97900390625
+        },
+        "2025-06-16": {
+          "activity_ids": [
+            "19447791126"
+          ],
+          "count": 1,
+          "distance": 2868.679931640625,
+          "elevation_gain": 14.385982513427734,
+          "moving_time": 1138.6140036582947
+        },
+        "2025-06-17": {
+          "activity_ids": [
+            "19458702118"
+          ],
+          "count": 1,
+          "distance": 2080.85009765625,
+          "elevation_gain": 8.153141021728516,
+          "moving_time": 815.5190124511719
+        },
+        "2025-06-23": {
+          "activity_ids": [
+            "19518650814"
+          ],
+          "count": 1,
+          "distance": 2153.60009765625,
+          "elevation_gain": 7.501033782958984,
+          "moving_time": 835.1169891357422
+        },
+        "2025-06-29": {
+          "activity_ids": [
+            "19577828073"
+          ],
+          "count": 1,
+          "distance": 1227.02001953125,
+          "elevation_gain": 4.222437858581543,
+          "moving_time": 426.0
+        },
+        "2025-07-01": {
+          "activity_ids": [
+            "19597570690"
+          ],
+          "count": 1,
+          "distance": 5030.75,
+          "elevation_gain": 42.952950954437256,
+          "moving_time": 1806.7539792060852
+        },
+        "2025-07-02": {
+          "activity_ids": [
+            "19607752218"
+          ],
+          "count": 1,
+          "distance": 5012.89013671875,
+          "elevation_gain": 25.55927276611328,
+          "moving_time": 1745.0010070800781
+        },
+        "2025-07-03": {
+          "activity_ids": [
+            "19618427509"
+          ],
+          "count": 1,
+          "distance": 2952.070068359375,
+          "elevation_gain": 7.410735607147217,
+          "moving_time": 1092.4389890432358
+        },
+        "2025-07-04": {
+          "activity_ids": [
+            "19627935247"
+          ],
+          "count": 1,
+          "distance": 6174.080078125,
+          "elevation_gain": 15.109253406524658,
+          "moving_time": 2221.232000231743
+        },
+        "2025-07-08": {
+          "activity_ids": [
+            "19667155356"
+          ],
+          "count": 1,
+          "distance": 5424.0,
+          "elevation_gain": 64.22988319396973,
+          "moving_time": 1999.0019836425781
+        },
+        "2025-07-11": {
+          "activity_ids": [
+            "19698928278",
+            "19698928666"
+          ],
+          "count": 2,
+          "distance": 3370.0299072265625,
+          "elevation_gain": 13.258773803710938,
+          "moving_time": 1193.1439895629883
+        },
+        "2025-07-12": {
+          "activity_ids": [
+            "19703850198"
+          ],
+          "count": 1,
+          "distance": 5041.27978515625,
+          "elevation_gain": 21.60736256837845,
+          "moving_time": 1749.8109741210938
+        },
+        "2025-07-14": {
+          "activity_ids": [
+            "19728344284"
+          ],
+          "count": 1,
+          "distance": 5245.33984375,
+          "elevation_gain": 74.9766616821289,
+          "moving_time": 2240.4239807128906
+        },
+        "2025-07-15": {
+          "activity_ids": [
+            "19738824038"
+          ],
+          "count": 1,
+          "distance": 4584.33984375,
+          "elevation_gain": 52.352630615234375,
+          "moving_time": 1757.7429912090302
+        },
+        "2025-07-17": {
+          "activity_ids": [
+            "19760795609"
+          ],
+          "count": 1,
+          "distance": 7007.52001953125,
+          "elevation_gain": 107.459228515625,
+          "moving_time": 2980.3139934539795
+        },
+        "2025-07-21": {
+          "activity_ids": [
+            "19800446340"
+          ],
+          "count": 1,
+          "distance": 5229.64990234375,
+          "elevation_gain": 75.68182563781738,
+          "moving_time": 2441.6709899902344
+        },
+        "2025-07-25": {
+          "activity_ids": [
+            "19842840169"
+          ],
+          "count": 1,
+          "distance": 2076.27001953125,
+          "elevation_gain": 9.16804313659668,
+          "moving_time": 746.0600131750107
+        },
+        "2025-07-26": {
+          "activity_ids": [
+            "19848263428"
+          ],
+          "count": 1,
+          "distance": 5028.009765625,
+          "elevation_gain": 14.011478662490845,
+          "moving_time": 1701.3349914550781
+        },
+        "2025-07-27": {
+          "activity_ids": [
+            "19862420632"
+          ],
+          "count": 1,
+          "distance": 1740.8399658203125,
+          "elevation_gain": 6.273338317871094,
+          "moving_time": 603.2820014953613
+        },
+        "2025-07-28": {
+          "activity_ids": [
+            "19872015325"
+          ],
+          "count": 1,
+          "distance": 5946.330078125,
+          "elevation_gain": 91.66754722595215,
+          "moving_time": 3137.2219848632812
+        },
+        "2025-07-29": {
+          "activity_ids": [
+            "19882857665"
+          ],
+          "count": 1,
+          "distance": 4245.81982421875,
+          "elevation_gain": 56.53213310241699,
+          "moving_time": 1763.5910034179688
+        },
+        "2025-07-31": {
+          "activity_ids": [
+            "19904464668"
+          ],
+          "count": 1,
+          "distance": 3843.469970703125,
+          "elevation_gain": 42.6590461730957,
+          "moving_time": 1605.3250122070312
+        },
+        "2025-08-02": {
+          "activity_ids": [
+            "19920218118"
+          ],
+          "count": 1,
+          "distance": 5046.6201171875,
+          "elevation_gain": 27.98925569653511,
+          "moving_time": 1745.4559936523438
+        },
+        "2025-08-03": {
+          "activity_ids": [
+            "19935334067"
+          ],
+          "count": 1,
+          "distance": 6498.31982421875,
+          "elevation_gain": 93.96483039855957,
+          "moving_time": 2864.945020675659
+        },
+        "2025-08-05": {
+          "activity_ids": [
+            "19956427109"
+          ],
+          "count": 1,
+          "distance": 5938.5498046875,
+          "elevation_gain": 93.42326164245605,
+          "moving_time": 2577.7030029296875
+        },
+        "2025-08-08": {
+          "activity_ids": [
+            "19990135084"
+          ],
+          "count": 1,
+          "distance": 6203.77001953125,
+          "elevation_gain": 82.20760726928711,
+          "moving_time": 3383.655029296875
+        },
+        "2025-08-14": {
+          "activity_ids": [
+            "20055553132"
+          ],
+          "count": 1,
+          "distance": 5962.759765625,
+          "elevation_gain": 98.03790664672852,
+          "moving_time": 2907.4990158081055
+        },
+        "2025-08-17": {
+          "activity_ids": [
+            "20085892375"
+          ],
+          "count": 1,
+          "distance": 5959.06005859375,
+          "elevation_gain": 89.44329071044922,
+          "moving_time": 2530.8020095825195
+        },
+        "2025-08-18": {
+          "activity_ids": [
+            "20096354255"
+          ],
+          "count": 1,
+          "distance": 6027.830078125,
+          "elevation_gain": 86.25836181640625,
+          "moving_time": 3312.070037841797
+        },
+        "2025-08-21": {
+          "activity_ids": [
+            "20129310646"
+          ],
+          "count": 1,
+          "distance": 4458.27001953125,
+          "elevation_gain": 58.14887809753418,
+          "moving_time": 1775.832015991211
+        },
+        "2025-08-23": {
+          "activity_ids": [
+            "20145338042"
+          ],
+          "count": 1,
+          "distance": 5032.02978515625,
+          "elevation_gain": 12.598330229520798,
+          "moving_time": 1683.3139953613281
+        },
+        "2025-08-24": {
+          "activity_ids": [
+            "20157925263"
+          ],
+          "count": 1,
+          "distance": 8394.2802734375,
+          "elevation_gain": 21.89103254675865,
+          "moving_time": 3598.2409977912903
+        },
+        "2025-08-26": {
+          "activity_ids": [
+            "20181421079"
+          ],
+          "count": 1,
+          "distance": 5124.64013671875,
+          "elevation_gain": 68.80599403381348,
+          "moving_time": 2055.4320068359375
+        },
+        "2025-08-28": {
+          "activity_ids": [
+            "20204440716"
+          ],
+          "count": 1,
+          "distance": 3980.260009765625,
+          "elevation_gain": 36.085960388183594,
+          "moving_time": 1848.0940055847168
+        },
+        "2025-09-04": {
+          "activity_ids": [
+            "20277038317"
+          ],
+          "count": 1,
+          "distance": 4206.08984375,
+          "elevation_gain": 50.146785736083984,
+          "moving_time": 1776.6630249023438
+        },
+        "2025-09-09": {
+          "activity_ids": [
+            "20329224001"
+          ],
+          "count": 1,
+          "distance": 5073.89013671875,
+          "elevation_gain": 55.72686958312988,
+          "moving_time": 1808.5299987792969
+        },
+        "2025-09-11": {
+          "activity_ids": [
+            "20350378829"
+          ],
+          "count": 1,
+          "distance": 4004.4599609375,
+          "elevation_gain": 49.52092170715332,
+          "moving_time": 1573.8070034980774
+        },
+        "2025-09-16": {
+          "activity_ids": [
+            "20401759983"
+          ],
+          "count": 1,
+          "distance": 4219.35986328125,
+          "elevation_gain": 51.07006645202637,
+          "moving_time": 1721.5070037841797
+        },
+        "2025-09-20": {
+          "activity_ids": [
+            "20439081101"
+          ],
+          "count": 1,
+          "distance": 5027.68994140625,
+          "elevation_gain": 21.98836588859558,
+          "moving_time": 1666.260009765625
+        },
+        "2025-09-21": {
+          "activity_ids": [
+            "20452064180"
+          ],
+          "count": 1,
+          "distance": 10942.259765625,
+          "elevation_gain": 38.27965919673443,
+          "moving_time": 4487.120964050293
+        },
+        "2025-09-27": {
+          "activity_ids": [
+            "20509777475"
+          ],
+          "count": 1,
+          "distance": 5011.75,
+          "elevation_gain": 5.927058458328247,
+          "moving_time": 1607.9670104980469
+        },
+        "2025-09-28": {
+          "activity_ids": [
+            "20522041094"
+          ],
+          "count": 1,
+          "distance": 6143.759765625,
+          "elevation_gain": 9.236348330974579,
+          "moving_time": 2617.1060180664062
+        },
+        "2025-10-02": {
+          "activity_ids": [
+            "20565854714"
+          ],
+          "count": 1,
+          "distance": 4601.33984375,
+          "elevation_gain": 59.15785789489746,
+          "moving_time": 1694.8849983215332
+        },
+        "2025-10-04": {
+          "activity_ids": [
+            "20580815215"
+          ],
+          "count": 1,
+          "distance": 5017.85986328125,
+          "elevation_gain": 7.109515458345413,
+          "moving_time": 1590.9100036621094
+        },
+        "2025-10-07": {
+          "activity_ids": [
+            "20614149863"
+          ],
+          "count": 1,
+          "distance": 5451.02001953125,
+          "elevation_gain": 69.99576187133789,
+          "moving_time": 2046.646987915039
+        },
+        "2025-10-11": {
+          "activity_ids": [
+            "20650222428"
+          ],
+          "count": 1,
+          "distance": 4809.39990234375,
+          "elevation_gain": 9.137717455625534,
+          "moving_time": 1653.260986328125
+        },
+        "2025-10-12": {
+          "activity_ids": [
+            "20665164224"
+          ],
+          "count": 1,
+          "distance": 10151.6103515625,
+          "elevation_gain": 100.70328712463379,
+          "moving_time": 4284.860046386719
+        },
+        "2025-10-14": {
+          "activity_ids": [
+            "20684396482"
+          ],
+          "count": 1,
+          "distance": 5928.10009765625,
+          "elevation_gain": 70.43519020080566,
+          "moving_time": 2368.4869842529297
+        },
+        "2025-10-16": {
+          "activity_ids": [
+            "20704913122"
+          ],
+          "count": 1,
+          "distance": 5929.64013671875,
+          "elevation_gain": 91.13893127441406,
+          "moving_time": 2111.761006116867
+        },
+        "2025-10-18": {
+          "activity_ids": [
+            "20720143602",
+            "20723835148"
+          ],
+          "count": 2,
+          "distance": 10988.080078125,
+          "elevation_gain": 98.74826910533011,
+          "moving_time": 4139.424987792969
+        },
+        "2025-10-19": {
+          "activity_ids": [
+            "20734607353"
+          ],
+          "count": 1,
+          "distance": 13539.08984375,
+          "elevation_gain": 143.2919158935547,
+          "moving_time": 5572.70499420166
+        },
+        "2025-10-25": {
+          "activity_ids": [
+            "20787241502"
+          ],
+          "count": 1,
+          "distance": 5018.02978515625,
+          "elevation_gain": 7.0,
+          "moving_time": 1677.0
+        },
+        "2025-10-30": {
+          "activity_ids": [
+            "20839703418"
+          ],
+          "count": 1,
+          "distance": 5036.0400390625,
+          "elevation_gain": 65.70489120483398,
+          "moving_time": 1741.7589874267578
+        },
+        "2025-11-01": {
+          "activity_ids": [
+            "20853462770"
+          ],
+          "count": 1,
+          "distance": 5028.18017578125,
+          "elevation_gain": 10.377580165863037,
+          "moving_time": 1594.0580139160156
+        },
+        "2025-11-02": {
+          "activity_ids": [
+            "20867155549"
+          ],
+          "count": 1,
+          "distance": 4094.320068359375,
+          "elevation_gain": 38.12729835510254,
+          "moving_time": 1705.754997253418
+        },
+        "2025-11-04": {
+          "activity_ids": [
+            "20887003520"
+          ],
+          "count": 1,
+          "distance": 5070.97021484375,
+          "elevation_gain": 62.919288635253906,
+          "moving_time": 1678.2590026855469
+        },
+        "2025-11-06": {
+          "activity_ids": [
+            "20908219072"
+          ],
+          "count": 1,
+          "distance": 8573.83984375,
+          "elevation_gain": 76.0312271118164,
+          "moving_time": 3334.5660095214844
+        },
+        "2025-11-08": {
+          "activity_ids": [
+            "20922744684"
+          ],
+          "count": 1,
+          "distance": 5012.10986328125,
+          "elevation_gain": 12.05611765384674,
+          "moving_time": 1627.468994140625
+        },
+        "2025-11-09": {
+          "activity_ids": [
+            "20935866822"
+          ],
+          "count": 1,
+          "distance": 4999.91015625,
+          "elevation_gain": 72.99474906921387,
+          "moving_time": 1708.466983795166
+        },
+        "2025-11-11": {
+          "activity_ids": [
+            "20955426249"
+          ],
+          "count": 1,
+          "distance": 5947.3798828125,
+          "elevation_gain": 73.42044639587402,
+          "moving_time": 2451.4500122070312
+        },
+        "2025-11-13": {
+          "activity_ids": [
+            "20976063617"
+          ],
+          "count": 1,
+          "distance": 8857.3603515625,
+          "elevation_gain": 77.01764869689941,
+          "moving_time": 3206.302032470703
+        },
+        "2025-11-15": {
+          "activity_ids": [
+            "20990130462"
+          ],
+          "count": 1,
+          "distance": 5033.02978515625,
+          "elevation_gain": 25.084199100732803,
+          "moving_time": 1610.0470275878906
+        },
+        "2025-11-16": {
+          "activity_ids": [
+            "21004605628"
+          ],
+          "count": 1,
+          "distance": 5221.81005859375,
+          "elevation_gain": 75.09086418151855,
+          "moving_time": 1788.0279846191406
+        },
+        "2025-11-18": {
+          "activity_ids": [
+            "21022076127"
+          ],
+          "count": 1,
+          "distance": 4697.43994140625,
+          "elevation_gain": 65.380126953125,
+          "moving_time": 1775.594985961914
+        },
+        "2025-11-20": {
+          "activity_ids": [
+            "21041418024"
+          ],
+          "count": 1,
+          "distance": 8240.099609375,
+          "elevation_gain": 65.11550903320312,
+          "moving_time": 3269.97998046875
+        },
+        "2025-11-22": {
+          "activity_ids": [
+            "21054607897"
+          ],
+          "count": 1,
+          "distance": 5025.52001953125,
+          "elevation_gain": 12.441733241081238,
+          "moving_time": 1577.2460021972656
+        },
+        "2025-11-25": {
+          "activity_ids": [
+            "21085026158"
+          ],
+          "count": 1,
+          "distance": 4665.33984375,
+          "elevation_gain": 62.14586067199707,
+          "moving_time": 1680.8409945964813
+        },
+        "2025-11-27": {
+          "activity_ids": [
+            "21104169167"
+          ],
+          "count": 1,
+          "distance": 6792.2998046875,
+          "elevation_gain": 87.0,
+          "moving_time": 2519.040008544922
+        },
+        "2025-11-28": {
+          "activity_ids": [
+            "21112166422"
+          ],
+          "count": 1,
+          "distance": 1737.1099853515625,
+          "elevation_gain": 6.0,
+          "moving_time": 532.9389953613281
+        },
+        "2025-11-29": {
+          "activity_ids": [
+            "21117138041"
+          ],
+          "count": 1,
+          "distance": 5009.27978515625,
+          "elevation_gain": 2.0,
+          "moving_time": 1511.7529907226562
+        },
+        "2025-11-30": {
+          "activity_ids": [
+            "21128869982"
+          ],
+          "count": 1,
+          "distance": 4375.4599609375,
+          "elevation_gain": 44.0,
+          "moving_time": 2104.6079864501953
+        },
+        "2025-12-01": {
+          "activity_ids": [
+            "21138167612"
+          ],
+          "count": 1,
+          "distance": 5453.31982421875,
+          "elevation_gain": 52.0,
+          "moving_time": 2619.6069946289062
+        },
+        "2025-12-02": {
+          "activity_ids": [
+            "21147135979"
+          ],
+          "count": 1,
+          "distance": 4959.6298828125,
+          "elevation_gain": 61.0,
+          "moving_time": 2098.0780029296875
+        },
+        "2025-12-03": {
+          "activity_ids": [
+            "21156662363"
+          ],
+          "count": 1,
+          "distance": 8246.26953125,
+          "elevation_gain": 75.0,
+          "moving_time": 2998.3350219726562
+        },
+        "2025-12-05": {
+          "activity_ids": [
+            "21174353229"
+          ],
+          "count": 1,
+          "distance": 5944.2900390625,
+          "elevation_gain": 76.0,
+          "moving_time": 2357.9640197753906
+        },
+        "2025-12-06": {
+          "activity_ids": [
+            "21179080285"
+          ],
+          "count": 1,
+          "distance": 5001.43994140625,
+          "elevation_gain": 2.0,
+          "moving_time": 1507.906005859375
+        },
+        "2025-12-07": {
+          "activity_ids": [
+            "21192129388"
+          ],
+          "count": 1,
+          "distance": 5913.77978515625,
+          "elevation_gain": 69.0,
+          "moving_time": 2400.2030029296875
+        },
+        "2025-12-09": {
+          "activity_ids": [
+            "21209568154"
+          ],
+          "count": 1,
+          "distance": 7211.14990234375,
+          "elevation_gain": 71.0,
+          "moving_time": 3200.97900390625
+        },
+        "2025-12-10": {
+          "activity_ids": [
+            "21218152791"
+          ],
+          "count": 1,
+          "distance": 5124.89990234375,
+          "elevation_gain": 59.0,
+          "moving_time": 2101.510986328125
+        },
+        "2025-12-11": {
+          "activity_ids": [
+            "21227434898"
+          ],
+          "count": 1,
+          "distance": 8094.330078125,
+          "elevation_gain": 81.0,
+          "moving_time": 2996.956024169922
+        },
+        "2025-12-14": {
+          "activity_ids": [
+            "21253585848"
+          ],
+          "count": 1,
+          "distance": 9386.16015625,
+          "elevation_gain": 92.0,
+          "moving_time": 3603.9310150146484
+        },
+        "2025-12-15": {
+          "activity_ids": [
+            "21261564721"
+          ],
+          "count": 1,
+          "distance": 5527.25,
+          "elevation_gain": 67.0,
+          "moving_time": 2100.3300170898438
+        },
+        "2025-12-16": {
+          "activity_ids": [
+            "21270278258"
+          ],
+          "count": 1,
+          "distance": 5794.08984375,
+          "elevation_gain": 68.0,
+          "moving_time": 2161.8920402526855
+        },
+        "2025-12-17": {
+          "activity_ids": [
+            "21279759307"
+          ],
+          "count": 1,
+          "distance": 5239.8798828125,
+          "elevation_gain": 60.0,
+          "moving_time": 2101.311996459961
+        },
+        "2025-12-21": {
+          "activity_ids": [
+            "21312774814"
+          ],
+          "count": 1,
+          "distance": 10080.98046875,
+          "elevation_gain": 103.0,
+          "moving_time": 4175.2659912109375
+        },
+        "2025-12-22": {
+          "activity_ids": [
+            "21321819593"
+          ],
+          "count": 1,
+          "distance": 4560.2900390625,
+          "elevation_gain": 49.0,
+          "moving_time": 1801.1840209960938
+        },
+        "2025-12-27": {
+          "activity_ids": [
+            "21358816408",
+            "21362050153"
+          ],
+          "count": 2,
+          "distance": 12271.830078125,
+          "elevation_gain": 86.0,
+          "moving_time": 4289.611000061035
+        },
+        "2025-12-29": {
+          "activity_ids": [
+            "21380906117"
+          ],
+          "count": 1,
+          "distance": 5857.39990234375,
+          "elevation_gain": 58.0,
+          "moving_time": 2098.1329956054688
+        },
+        "2025-12-30": {
+          "activity_ids": [
+            "21390702713"
+          ],
+          "count": 1,
+          "distance": 5951.5,
+          "elevation_gain": 76.0,
+          "moving_time": 2300.4500122070312
+        },
+        "2025-12-31": {
+          "activity_ids": [
+            "21397561715"
+          ],
+          "count": 1,
+          "distance": 4994.330078125,
+          "elevation_gain": 53.0,
+          "moving_time": 1943.2710266113281
+        }
+      },
+      "Walk": {
+        "2025-02-24": {
+          "activity_ids": [
+            "18362275190"
+          ],
+          "count": 1,
+          "distance": 8729.740234375,
+          "elevation_gain": 136.0519733428955,
+          "moving_time": 4354.0
+        },
+        "2025-02-25": {
+          "activity_ids": [
+            "18368841529",
+            "18371237751"
+          ],
+          "count": 2,
+          "distance": 8417.5400390625,
+          "elevation_gain": 103.55651473999023,
+          "moving_time": 5323.0
+        },
+        "2025-02-26": {
+          "activity_ids": [
+            "18380954895"
+          ],
+          "count": 1,
+          "distance": 5918.47998046875,
+          "elevation_gain": 83.55652618408203,
+          "moving_time": 3340.0
+        },
+        "2025-02-27": {
+          "activity_ids": [
+            "18389159452"
+          ],
+          "count": 1,
+          "distance": 4058.39990234375,
+          "elevation_gain": 58.14042282104492,
+          "moving_time": 2982.0
+        },
+        "2025-03-01": {
+          "activity_ids": [
+            "18404093928"
+          ],
+          "count": 1,
+          "distance": 4009.830078125,
+          "elevation_gain": 60.57321357727051,
+          "moving_time": 2999.0
+        },
+        "2025-03-02": {
+          "activity_ids": [
+            "18413475651"
+          ],
+          "count": 1,
+          "distance": 5992.9501953125,
+          "elevation_gain": 107.42378044128418,
+          "moving_time": 4142.0
+        },
+        "2025-03-04": {
+          "activity_ids": [
+            "18434770979"
+          ],
+          "count": 1,
+          "distance": 5916.0498046875,
+          "elevation_gain": 73.2833309173584,
+          "moving_time": 3352.0
+        },
+        "2025-03-13": {
+          "activity_ids": [
+            "18519317032"
+          ],
+          "count": 1,
+          "distance": 5991.22998046875,
+          "elevation_gain": 95.75786018371582,
+          "moving_time": 4628.0
+        },
+        "2025-03-14": {
+          "activity_ids": [
+            "18528375358"
+          ],
+          "count": 1,
+          "distance": 5938.259765625,
+          "elevation_gain": 85.98430824279785,
+          "moving_time": 2803.0
+        },
+        "2025-03-15": {
+          "activity_ids": [
+            "18537121813"
+          ],
+          "count": 1,
+          "distance": 5934.4501953125,
+          "elevation_gain": 93.50993156433105,
+          "moving_time": 3313.0
+        },
+        "2025-03-16": {
+          "activity_ids": [
+            "18546127517"
+          ],
+          "count": 1,
+          "distance": 8724.650390625,
+          "elevation_gain": 139.17620277404785,
+          "moving_time": 4619.0
+        },
+        "2025-03-20": {
+          "activity_ids": [
+            "18584841409"
+          ],
+          "count": 1,
+          "distance": 8733.580078125,
+          "elevation_gain": 133.6235122680664,
+          "moving_time": 4656.0
+        },
+        "2025-03-23": {
+          "activity_ids": [
+            "18609301076",
+            "18609930088",
+            "18611558868"
+          ],
+          "count": 3,
+          "distance": 16155.209716796875,
+          "elevation_gain": 282.7910785675049,
+          "moving_time": 10382.0
+        },
+        "2025-03-24": {
+          "activity_ids": [
+            "18621513264"
+          ],
+          "count": 1,
+          "distance": 5974.10986328125,
+          "elevation_gain": 99.11339569091797,
+          "moving_time": 3724.0
+        },
+        "2025-03-25": {
+          "activity_ids": [
+            "18628677043",
+            "18630950349"
+          ],
+          "count": 2,
+          "distance": 10010.85009765625,
+          "elevation_gain": 143.87338066101074,
+          "moving_time": 6053.0
+        },
+        "2025-03-26": {
+          "activity_ids": [
+            "18640619743"
+          ],
+          "count": 1,
+          "distance": 5988.509765625,
+          "elevation_gain": 97.23854064941406,
+          "moving_time": 3255.0
+        },
+        "2025-03-27": {
+          "activity_ids": [
+            "18648449191",
+            "18650194311"
+          ],
+          "count": 2,
+          "distance": 9972.7001953125,
+          "elevation_gain": 154.625093460083,
+          "moving_time": 6223.0
+        },
+        "2025-03-28": {
+          "activity_ids": [
+            "18660982219"
+          ],
+          "count": 1,
+          "distance": 5931.2900390625,
+          "elevation_gain": 95.3062572479248,
+          "moving_time": 3436.93994140625
+        },
+        "2025-03-29": {
+          "activity_ids": [
+            "18666628885",
+            "18669700645"
+          ],
+          "count": 2,
+          "distance": 10062.080078125,
+          "elevation_gain": 161.72973251342773,
+          "moving_time": 6194.0
+        },
+        "2025-03-30": {
+          "activity_ids": [
+            "18675240348"
+          ],
+          "count": 1,
+          "distance": 4092.6201171875,
+          "elevation_gain": 69.68977546691895,
+          "moving_time": 3173.0
+        },
+        "2025-04-01": {
+          "activity_ids": [
+            "18694953586"
+          ],
+          "count": 1,
+          "distance": 4071.2900390625,
+          "elevation_gain": 54.19576454162598,
+          "moving_time": 2592.0
+        },
+        "2025-04-03": {
+          "activity_ids": [
+            "18715150551"
+          ],
+          "count": 1,
+          "distance": 4074.77001953125,
+          "elevation_gain": 70.67226600646973,
+          "moving_time": 2674.0
+        },
+        "2025-04-04": {
+          "activity_ids": [
+            "18724468377"
+          ],
+          "count": 1,
+          "distance": 4080.72998046875,
+          "elevation_gain": 66.2309684753418,
+          "moving_time": 3629.0
+        },
+        "2025-04-05": {
+          "activity_ids": [
+            "18733397644",
+            "18735077490"
+          ],
+          "count": 2,
+          "distance": 6566.10986328125,
+          "elevation_gain": 103.79653549194336,
+          "moving_time": 5255.0
+        },
+        "2025-04-06": {
+          "activity_ids": [
+            "18742989429",
+            "18747331245"
+          ],
+          "count": 2,
+          "distance": 12853.7099609375,
+          "elevation_gain": 207.9750919342041,
+          "moving_time": 7610.0
+        },
+        "2025-04-08": {
+          "activity_ids": [
+            "18763196217",
+            "18765929259"
+          ],
+          "count": 2,
+          "distance": 9939.139892578125,
+          "elevation_gain": 145.74016952514648,
+          "moving_time": 5833.0
+        },
+        "2025-04-09": {
+          "activity_ids": [
+            "18776247170"
+          ],
+          "count": 1,
+          "distance": 8776.509765625,
+          "elevation_gain": 132.4790153503418,
+          "moving_time": 5518.0
+        },
+        "2025-04-10": {
+          "activity_ids": [
+            "18784498982",
+            "18786642884"
+          ],
+          "count": 2,
+          "distance": 10014.369873046875,
+          "elevation_gain": 157.00910186767578,
+          "moving_time": 5684.0
+        },
+        "2025-04-19": {
+          "activity_ids": [
+            "18871534105"
+          ],
+          "count": 1,
+          "distance": 2469.860107421875,
+          "elevation_gain": 32.25116729736328,
+          "moving_time": 1919.0
+        },
+        "2025-04-20": {
+          "activity_ids": [
+            "18881728123"
+          ],
+          "count": 1,
+          "distance": 5936.97998046875,
+          "elevation_gain": 87.80832862854004,
+          "moving_time": 3654.0
+        },
+        "2025-04-22": {
+          "activity_ids": [
+            "18897615579",
+            "18900713926"
+          ],
+          "count": 2,
+          "distance": 9975.919921875,
+          "elevation_gain": 134.93336486816406,
+          "moving_time": 5680.0
+        },
+        "2025-04-23": {
+          "activity_ids": [
+            "18910145973"
+          ],
+          "count": 1,
+          "distance": 5959.5498046875,
+          "elevation_gain": 84.29076957702637,
+          "moving_time": 2605.0
+        },
+        "2025-04-24": {
+          "activity_ids": [
+            "18920584748"
+          ],
+          "count": 1,
+          "distance": 5953.4501953125,
+          "elevation_gain": 82.01958274841309,
+          "moving_time": 3302.0
+        },
+        "2025-04-27": {
+          "activity_ids": [
+            "18949428917"
+          ],
+          "count": 1,
+          "distance": 5947.31982421875,
+          "elevation_gain": 96.30251502990723,
+          "moving_time": 3386.0
+        },
+        "2025-04-28": {
+          "activity_ids": [
+            "18958731534"
+          ],
+          "count": 1,
+          "distance": 5955.35986328125,
+          "elevation_gain": 93.3814926147461,
+          "moving_time": 3601.787109375
+        },
+        "2025-04-29": {
+          "activity_ids": [
+            "18970589835"
+          ],
+          "count": 1,
+          "distance": 8743.669921875,
+          "elevation_gain": 140.23719215393066,
+          "moving_time": 5105.0
+        },
+        "2025-05-02": {
+          "activity_ids": [
+            "19002125297"
+          ],
+          "count": 1,
+          "distance": 5965.41015625,
+          "elevation_gain": 91.03176689147949,
+          "moving_time": 3626.0
+        },
+        "2025-05-03": {
+          "activity_ids": [
+            "19008293824"
+          ],
+          "count": 1,
+          "distance": 8743.599609375,
+          "elevation_gain": 128.34840202331543,
+          "moving_time": 4668.0
+        },
+        "2025-05-04": {
+          "activity_ids": [
+            "19020806817"
+          ],
+          "count": 1,
+          "distance": 5966.25,
+          "elevation_gain": 103.01382446289062,
+          "moving_time": 3162.0
+        },
+        "2025-05-11": {
+          "activity_ids": [
+            "19090241150"
+          ],
+          "count": 1,
+          "distance": 5950.3701171875,
+          "elevation_gain": 84.59776878356934,
+          "moving_time": 3415.0
+        },
+        "2025-05-12": {
+          "activity_ids": [
+            "19099193005"
+          ],
+          "count": 1,
+          "distance": 5945.85986328125,
+          "elevation_gain": 83.00866508483887,
+          "moving_time": 3367.0
+        },
+        "2025-05-15": {
+          "activity_ids": [
+            "19131651304"
+          ],
+          "count": 1,
+          "distance": 5959.14013671875,
+          "elevation_gain": 87.66759300231934,
+          "moving_time": 3262.360107421875
+        },
+        "2025-05-22": {
+          "activity_ids": [
+            "19200639535"
+          ],
+          "count": 1,
+          "distance": 5967.43017578125,
+          "elevation_gain": 91.686767578125,
+          "moving_time": 3245.0
+        },
+        "2025-05-24": {
+          "activity_ids": [
+            "19218654989"
+          ],
+          "count": 1,
+          "distance": 5964.7001953125,
+          "elevation_gain": 92.3497543334961,
+          "moving_time": 3328.0
+        },
+        "2025-05-26": {
+          "activity_ids": [
+            "19237871106"
+          ],
+          "count": 1,
+          "distance": 5965.5,
+          "elevation_gain": 86.98853302001953,
+          "moving_time": 3767.0
+        },
+        "2025-05-29": {
+          "activity_ids": [
+            "19267954109"
+          ],
+          "count": 1,
+          "distance": 5967.81982421875,
+          "elevation_gain": 87.99077033996582,
+          "moving_time": 3351.0
+        },
+        "2025-06-02": {
+          "activity_ids": [
+            "19308054290"
+          ],
+          "count": 1,
+          "distance": 6022.89990234375,
+          "elevation_gain": 83.2040786743164,
+          "moving_time": 3753.0
+        },
+        "2025-06-04": {
+          "activity_ids": [
+            "19328584147"
+          ],
+          "count": 1,
+          "distance": 5971.240234375,
+          "elevation_gain": 84.52429962158203,
+          "moving_time": 3599.0
+        },
+        "2025-06-09": {
+          "activity_ids": [
+            "19377470977"
+          ],
+          "count": 1,
+          "distance": 5963.7900390625,
+          "elevation_gain": 92.65857887268066,
+          "moving_time": 3695.0
+        },
+        "2025-06-11": {
+          "activity_ids": [
+            "19398423574"
+          ],
+          "count": 1,
+          "distance": 5939.27001953125,
+          "elevation_gain": 88.6371078491211,
+          "moving_time": 3548.0
+        },
+        "2025-06-18": {
+          "activity_ids": [
+            "19469122535"
+          ],
+          "count": 1,
+          "distance": 5961.02001953125,
+          "elevation_gain": 71.12130737304688,
+          "moving_time": 3305.0
+        },
+        "2025-06-20": {
+          "activity_ids": [
+            "19489876631"
+          ],
+          "count": 1,
+          "distance": 5968.419921875,
+          "elevation_gain": 71.9559211730957,
+          "moving_time": 3413.0
+        },
+        "2025-07-07": {
+          "activity_ids": [
+            "19657123652"
+          ],
+          "count": 1,
+          "distance": 5977.14990234375,
+          "elevation_gain": 75.29695320129395,
+          "moving_time": 3397.0
+        },
+        "2025-07-20": {
+          "activity_ids": [
+            "19790668673"
+          ],
+          "count": 1,
+          "distance": 5977.14013671875,
+          "elevation_gain": 76.99988174438477,
+          "moving_time": 3101.0
+        },
+        "2025-08-22": {
+          "activity_ids": [
+            "20139470745"
+          ],
+          "count": 1,
+          "distance": 5954.56982421875,
+          "elevation_gain": 86.7227954864502,
+          "moving_time": 3149.0
+        },
+        "2025-08-25": {
+          "activity_ids": [
+            "20170933097"
+          ],
+          "count": 1,
+          "distance": 5983.06982421875,
+          "elevation_gain": 87.56020927429199,
+          "moving_time": 4238.0
+        },
+        "2025-09-01": {
+          "activity_ids": [
+            "20243824523"
+          ],
+          "count": 1,
+          "distance": 5994.31982421875,
+          "elevation_gain": 91.34243202209473,
+          "moving_time": 4260.0
+        },
+        "2025-12-21": {
+          "activity_ids": [
+            "21311104410"
+          ],
+          "count": 1,
+          "distance": 4397.83984375,
+          "elevation_gain": 16.0,
+          "moving_time": 3040.333984375
+        }
+      },
+      "breathwork": {
+        "2025-05-28": {
+          "activity_ids": [
+            "19256023123"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 369.3970031738281
+        }
+      }
+    },
+    "2026": {
+      "Hike": {
+        "2026-01-04": {
+          "activity_ids": [
+            "21435620376"
+          ],
+          "count": 1,
+          "distance": 9745.75,
+          "elevation_gain": 373.0,
+          "moving_time": 5807.0
+        },
+        "2026-04-07": {
+          "activity_ids": [
+            "22434170447",
+            "22434370513",
+            "22434765911"
+          ],
+          "count": 3,
+          "distance": 10934.47998046875,
+          "elevation_gain": 494.0,
+          "moving_time": 9437.0
+        },
+        "2026-09-12": {
+          "activity_ids": [
+            "24330181939"
+          ],
+          "count": 1,
+          "distance": 13991.5,
+          "elevation_gain": 934.0,
+          "moving_time": 7916.0
+        },
+        "2026-09-13": {
+          "activity_ids": [
+            "24342883397"
+          ],
+          "count": 1,
+          "distance": 17348.4609375,
+          "elevation_gain": 495.0,
+          "moving_time": 7357.0
+        },
+        "2026-09-25": {
+          "activity_ids": [
+            "24488662703"
+          ],
+          "count": 1,
+          "distance": 8094.759765625,
+          "elevation_gain": 202.0,
+          "moving_time": 6773.0
+        }
+      },
+      "MountainBikeRide": {
+        "2026-12-27": {
+          "activity_ids": [
+            "25516752020"
+          ],
+          "count": 1,
+          "distance": 10240.990234375,
+          "elevation_gain": 363.0,
+          "moving_time": 5024.0
+        }
+      },
+      "Run": {
+        "2026-01-01": {
+          "activity_ids": [
+            "21406422272"
+          ],
+          "count": 1,
+          "distance": 5009.7900390625,
+          "elevation_gain": 5.0,
+          "moving_time": 1601.06201171875
+        },
+        "2026-01-03": {
+          "activity_ids": [
+            "21424277623"
+          ],
+          "count": 1,
+          "distance": 5041.169921875,
+          "elevation_gain": 2.0,
+          "moving_time": 2173.0
+        },
+        "2026-01-04": {
+          "activity_ids": [
+            "21438840750"
+          ],
+          "count": 1,
+          "distance": 9189.490234375,
+          "elevation_gain": 98.0,
+          "moving_time": 3781.8999938964844
+        },
+        "2026-01-05": {
+          "activity_ids": [
+            "21448204971"
+          ],
+          "count": 1,
+          "distance": 2731.169921875,
+          "elevation_gain": 24.0,
+          "moving_time": 1440.0
+        },
+        "2026-01-10": {
+          "activity_ids": [
+            "21495679960",
+            "21500006885"
+          ],
+          "count": 2,
+          "distance": 14481.6396484375,
+          "elevation_gain": 104.0,
+          "moving_time": 5590.525993347168
+        },
+        "2026-01-11": {
+          "activity_ids": [
+            "21509125846"
+          ],
+          "count": 1,
+          "distance": 2725.52001953125,
+          "elevation_gain": 23.0,
+          "moving_time": 1467.0
+        },
+        "2026-01-12": {
+          "activity_ids": [
+            "21520428755"
+          ],
+          "count": 1,
+          "distance": 5651.43017578125,
+          "elevation_gain": 46.0,
+          "moving_time": 2613.2369995117188
+        },
+        "2026-01-15": {
+          "activity_ids": [
+            "21553557820"
+          ],
+          "count": 1,
+          "distance": 4565.25,
+          "elevation_gain": 50.0,
+          "moving_time": 1807.3170166015625
+        },
+        "2026-01-16": {
+          "activity_ids": [
+            "21563974546"
+          ],
+          "count": 1,
+          "distance": 5761.490234375,
+          "elevation_gain": 63.0,
+          "moving_time": 2525.6579971313477
+        },
+        "2026-01-17": {
+          "activity_ids": [
+            "21569616523"
+          ],
+          "count": 1,
+          "distance": 5029.4599609375,
+          "elevation_gain": 2.0,
+          "moving_time": 1691.5130004882812
+        },
+        "2026-01-20": {
+          "activity_ids": [
+            "21605867644"
+          ],
+          "count": 1,
+          "distance": 8072.93017578125,
+          "elevation_gain": 96.0,
+          "moving_time": 3109.0069885253906
+        },
+        "2026-01-21": {
+          "activity_ids": [
+            "21617127937"
+          ],
+          "count": 1,
+          "distance": 5255.39990234375,
+          "elevation_gain": 63.0,
+          "moving_time": 2073.27099609375
+        },
+        "2026-01-24": {
+          "activity_ids": [
+            "21643943035"
+          ],
+          "count": 1,
+          "distance": 5016.06005859375,
+          "elevation_gain": 0.0,
+          "moving_time": 1513.5039978027344
+        },
+        "2026-01-26": {
+          "activity_ids": [
+            "21668313459"
+          ],
+          "count": 1,
+          "distance": 8066.77978515625,
+          "elevation_gain": 81.0,
+          "moving_time": 3441.93798828125
+        },
+        "2026-01-27": {
+          "activity_ids": [
+            "21677815317"
+          ],
+          "count": 1,
+          "distance": 5001.509765625,
+          "elevation_gain": 58.0,
+          "moving_time": 1927.3839721679688
+        },
+        "2026-01-29": {
+          "activity_ids": [
+            "21699568070"
+          ],
+          "count": 1,
+          "distance": 6903.72998046875,
+          "elevation_gain": 77.0,
+          "moving_time": 2522.1799926757812
+        },
+        "2026-01-31": {
+          "activity_ids": [
+            "21714267396"
+          ],
+          "count": 1,
+          "distance": 5029.58984375,
+          "elevation_gain": 4.0,
+          "moving_time": 1556.9960021972656
+        },
+        "2026-02-03": {
+          "activity_ids": [
+            "21749066693"
+          ],
+          "count": 1,
+          "distance": 6511.77001953125,
+          "elevation_gain": 82.0,
+          "moving_time": 2477.67098236084
+        },
+        "2026-02-04": {
+          "activity_ids": [
+            "21759758026"
+          ],
+          "count": 1,
+          "distance": 5216.419921875,
+          "elevation_gain": 58.0,
+          "moving_time": 1943.0530128479004
+        },
+        "2026-02-05": {
+          "activity_ids": [
+            "21771050809"
+          ],
+          "count": 1,
+          "distance": 6505.64990234375,
+          "elevation_gain": 81.0,
+          "moving_time": 2412.7769927978516
+        },
+        "2026-02-06": {
+          "activity_ids": [
+            "21780729017"
+          ],
+          "count": 1,
+          "distance": 3202.1201171875,
+          "elevation_gain": 35.0,
+          "moving_time": 1631.726999282837
+        },
+        "2026-02-07": {
+          "activity_ids": [
+            "21786567127"
+          ],
+          "count": 1,
+          "distance": 5010.06982421875,
+          "elevation_gain": 3.0,
+          "moving_time": 1473.1119995117188
+        },
+        "2026-02-10": {
+          "activity_ids": [
+            "21822568215"
+          ],
+          "count": 1,
+          "distance": 7799.68994140625,
+          "elevation_gain": 89.0,
+          "moving_time": 3051.220001220703
+        },
+        "2026-02-11": {
+          "activity_ids": [
+            "21832993440"
+          ],
+          "count": 1,
+          "distance": 5227.33984375,
+          "elevation_gain": 58.0,
+          "moving_time": 1926.9649963378906
+        },
+        "2026-02-14": {
+          "activity_ids": [
+            "21859335682"
+          ],
+          "count": 1,
+          "distance": 5014.0,
+          "elevation_gain": 38.0,
+          "moving_time": 1487.3770141601562
+        },
+        "2026-02-15": {
+          "activity_ids": [
+            "21873365787"
+          ],
+          "count": 1,
+          "distance": 9165.599609375,
+          "elevation_gain": 99.0,
+          "moving_time": 3560.3629760742188
+        },
+        "2026-02-16": {
+          "activity_ids": [
+            "21884001426"
+          ],
+          "count": 1,
+          "distance": 5434.5498046875,
+          "elevation_gain": 69.0,
+          "moving_time": 2166.4209899902344
+        },
+        "2026-02-17": {
+          "activity_ids": [
+            "21894013550"
+          ],
+          "count": 1,
+          "distance": 6891.0498046875,
+          "elevation_gain": 64.0,
+          "moving_time": 2511.0
+        },
+        "2026-02-18": {
+          "activity_ids": [
+            "21904728452"
+          ],
+          "count": 1,
+          "distance": 5522.06005859375,
+          "elevation_gain": 64.0,
+          "moving_time": 2175.147018432617
+        },
+        "2026-02-19": {
+          "activity_ids": [
+            "21915778604"
+          ],
+          "count": 1,
+          "distance": 3257.590087890625,
+          "elevation_gain": 33.0,
+          "moving_time": 1620.5709762573242
+        },
+        "2026-02-21": {
+          "activity_ids": [
+            "21931702810"
+          ],
+          "count": 1,
+          "distance": 5014.2001953125,
+          "elevation_gain": 2.0,
+          "moving_time": 1472.4169921875
+        },
+        "2026-02-22": {
+          "activity_ids": [
+            "21947019667"
+          ],
+          "count": 1,
+          "distance": 10312.150390625,
+          "elevation_gain": 115.0,
+          "moving_time": 4073.818000793457
+        },
+        "2026-02-23": {
+          "activity_ids": [
+            "21956765320"
+          ],
+          "count": 1,
+          "distance": 5039.18994140625,
+          "elevation_gain": 53.0,
+          "moving_time": 1868.406982421875
+        },
+        "2026-02-24": {
+          "activity_ids": [
+            "21967287072"
+          ],
+          "count": 1,
+          "distance": 5375.81005859375,
+          "elevation_gain": 50.0,
+          "moving_time": 2463.686004638672
+        },
+        "2026-02-26": {
+          "activity_ids": [
+            "21990697172"
+          ],
+          "count": 1,
+          "distance": 7035.81005859375,
+          "elevation_gain": 77.0,
+          "moving_time": 2523.0459899902344
+        },
+        "2026-02-27": {
+          "activity_ids": [
+            "22000810881"
+          ],
+          "count": 1,
+          "distance": 5948.75,
+          "elevation_gain": 77.0,
+          "moving_time": 2334.4929809570312
+        },
+        "2026-02-28": {
+          "activity_ids": [
+            "22007315333"
+          ],
+          "count": 1,
+          "distance": 5021.72021484375,
+          "elevation_gain": 3.0,
+          "moving_time": 1412.1969909667969
+        },
+        "2026-03-01": {
+          "activity_ids": [
+            "22023688770"
+          ],
+          "count": 1,
+          "distance": 6346.759765625,
+          "elevation_gain": 76.0,
+          "moving_time": 2434.7890014648438
+        },
+        "2026-03-02": {
+          "activity_ids": [
+            "22033554895"
+          ],
+          "count": 1,
+          "distance": 9711.1796875,
+          "elevation_gain": 103.0,
+          "moving_time": 3907.116973876953
+        },
+        "2026-03-10": {
+          "activity_ids": [
+            "22124133311"
+          ],
+          "count": 1,
+          "distance": 7900.8798828125,
+          "elevation_gain": 92.0,
+          "moving_time": 3422.6609802246094
+        },
+        "2026-03-11": {
+          "activity_ids": [
+            "22135718618"
+          ],
+          "count": 1,
+          "distance": 5392.2099609375,
+          "elevation_gain": 67.0,
+          "moving_time": 2170.8890075683594
+        },
+        "2026-03-12": {
+          "activity_ids": [
+            "22147223385"
+          ],
+          "count": 1,
+          "distance": 3024.260009765625,
+          "elevation_gain": 31.0,
+          "moving_time": 1598.0
+        },
+        "2026-03-13": {
+          "activity_ids": [
+            "22157723556"
+          ],
+          "count": 1,
+          "distance": 5816.5,
+          "elevation_gain": 56.0,
+          "moving_time": 2106.092010498047
+        },
+        "2026-03-14": {
+          "activity_ids": [
+            "22163982956"
+          ],
+          "count": 1,
+          "distance": 5013.330078125,
+          "elevation_gain": 3.0,
+          "moving_time": 1502.2640075683594
+        },
+        "2026-03-15": {
+          "activity_ids": [
+            "22179897790"
+          ],
+          "count": 1,
+          "distance": 11310.1396484375,
+          "elevation_gain": 112.0,
+          "moving_time": 4495.575988769531
+        },
+        "2026-03-19": {
+          "activity_ids": [
+            "22224234868"
+          ],
+          "count": 1,
+          "distance": 5165.08984375,
+          "elevation_gain": 56.0,
+          "moving_time": 1966.4400024414062
+        },
+        "2026-03-21": {
+          "activity_ids": [
+            "22242142273"
+          ],
+          "count": 1,
+          "distance": 5018.7099609375,
+          "elevation_gain": 4.0,
+          "moving_time": 1573.2549743652344
+        },
+        "2026-03-22": {
+          "activity_ids": [
+            "22257726178"
+          ],
+          "count": 1,
+          "distance": 8261.4404296875,
+          "elevation_gain": 89.0,
+          "moving_time": 3436.468994140625
+        },
+        "2026-03-23": {
+          "activity_ids": [
+            "22269985521"
+          ],
+          "count": 1,
+          "distance": 10561.6103515625,
+          "elevation_gain": 116.0,
+          "moving_time": 4379.184997558594
+        },
+        "2026-03-24": {
+          "activity_ids": [
+            "22281441327"
+          ],
+          "count": 1,
+          "distance": 4719.22998046875,
+          "elevation_gain": 57.0,
+          "moving_time": 1813.7330017089844
+        },
+        "2026-03-26": {
+          "activity_ids": [
+            "22304370201"
+          ],
+          "count": 1,
+          "distance": 8298.73046875,
+          "elevation_gain": 85.0,
+          "moving_time": 2882.4749755859375
+        },
+        "2026-03-28": {
+          "activity_ids": [
+            "22320344279"
+          ],
+          "count": 1,
+          "distance": 5003.10009765625,
+          "elevation_gain": 17.0,
+          "moving_time": 1489.1949973106384
+        },
+        "2026-04-02": {
+          "activity_ids": [
+            "22381623762"
+          ],
+          "count": 1,
+          "distance": 8258.6796875,
+          "elevation_gain": 91.0,
+          "moving_time": 3228.2839965820312
+        },
+        "2026-04-05": {
+          "activity_ids": [
+            "22412940914"
+          ],
+          "count": 1,
+          "distance": 10713.3896484375,
+          "elevation_gain": 151.0,
+          "moving_time": 4313.279998779297
+        },
+        "2026-04-06": {
+          "activity_ids": [
+            "22424541890"
+          ],
+          "count": 1,
+          "distance": 4503.97021484375,
+          "elevation_gain": 68.0,
+          "moving_time": 1788.7380065917969
+        },
+        "2026-04-11": {
+          "activity_ids": [
+            "22481762591"
+          ],
+          "count": 1,
+          "distance": 5064.990234375,
+          "elevation_gain": 59.0,
+          "moving_time": 1695.6619873046875
+        },
+        "2026-04-12": {
+          "activity_ids": [
+            "22498243039"
+          ],
+          "count": 1,
+          "distance": 5927.97021484375,
+          "elevation_gain": 83.0,
+          "moving_time": 2341.155029296875
+        },
+        "2026-04-18": {
+          "activity_ids": [
+            "22563496417"
+          ],
+          "count": 1,
+          "distance": 5013.47998046875,
+          "elevation_gain": 10.0,
+          "moving_time": 1441.6119995117188
+        },
+        "2026-04-19": {
+          "activity_ids": [
+            "22580893038"
+          ],
+          "count": 1,
+          "distance": 5938.81982421875,
+          "elevation_gain": 76.0,
+          "moving_time": 2374.292022705078
+        },
+        "2026-04-21": {
+          "activity_ids": [
+            "22603787304"
+          ],
+          "count": 1,
+          "distance": 7920.68994140625,
+          "elevation_gain": 87.0,
+          "moving_time": 2968.5960083007812
+        },
+        "2026-04-23": {
+          "activity_ids": [
+            "22628817523"
+          ],
+          "count": 1,
+          "distance": 7222.419921875,
+          "elevation_gain": 82.0,
+          "moving_time": 2893.2129821777344
+        },
+        "2026-04-27": {
+          "activity_ids": [
+            "22675261891"
+          ],
+          "count": 1,
+          "distance": 5930.1201171875,
+          "elevation_gain": 78.0,
+          "moving_time": 2140.803985595703
+        },
+        "2026-04-29": {
+          "activity_ids": [
+            "22700169440"
+          ],
+          "count": 1,
+          "distance": 6516.419921875,
+          "elevation_gain": 81.0,
+          "moving_time": 2486.4429931640625
+        },
+        "2026-05-02": {
+          "activity_ids": [
+            "22730769669"
+          ],
+          "count": 1,
+          "distance": 5006.18017578125,
+          "elevation_gain": 17.0,
+          "moving_time": 1593.5419921875
+        },
+        "2026-05-03": {
+          "activity_ids": [
+            "22747919510"
+          ],
+          "count": 1,
+          "distance": 7289.08984375,
+          "elevation_gain": 86.0,
+          "moving_time": 2944.5039978027344
+        },
+        "2026-05-04": {
+          "activity_ids": [
+            "22759377800"
+          ],
+          "count": 1,
+          "distance": 9034.3203125,
+          "elevation_gain": 93.0,
+          "moving_time": 3742.6000061035156
+        },
+        "2026-05-05": {
+          "activity_ids": [
+            "22770990213"
+          ],
+          "count": 1,
+          "distance": 5120.9599609375,
+          "elevation_gain": 59.0,
+          "moving_time": 1923.1220054626465
+        },
+        "2026-05-06": {
+          "activity_ids": [
+            "22783182536"
+          ],
+          "count": 1,
+          "distance": 3014.719970703125,
+          "elevation_gain": 31.0,
+          "moving_time": 1488.0
+        },
+        "2026-05-07": {
+          "activity_ids": [
+            "22795254354"
+          ],
+          "count": 1,
+          "distance": 7762.7900390625,
+          "elevation_gain": 94.0,
+          "moving_time": 2882.1749877929688
+        },
+        "2026-05-09": {
+          "activity_ids": [
+            "22813135507"
+          ],
+          "count": 1,
+          "distance": 5018.27001953125,
+          "elevation_gain": 10.0,
+          "moving_time": 1429.614013671875
+        },
+        "2026-05-16": {
+          "activity_ids": [
+            "22894136066"
+          ],
+          "count": 1,
+          "distance": 5017.3798828125,
+          "elevation_gain": 7.0,
+          "moving_time": 1479.7230224609375
+        },
+        "2026-05-19": {
+          "activity_ids": [
+            "22933380891"
+          ],
+          "count": 1,
+          "distance": 5946.18017578125,
+          "elevation_gain": 80.0,
+          "moving_time": 2286.0379943847656
+        },
+        "2026-05-20": {
+          "activity_ids": [
+            "22945427824"
+          ],
+          "count": 1,
+          "distance": 5941.7900390625,
+          "elevation_gain": 76.0,
+          "moving_time": 2450.2139892578125
+        },
+        "2026-05-21": {
+          "activity_ids": [
+            "22958253356"
+          ],
+          "count": 1,
+          "distance": 5944.35009765625,
+          "elevation_gain": 77.0,
+          "moving_time": 2437.9740142822266
+        },
+        "2026-05-23": {
+          "activity_ids": [
+            "22976162349"
+          ],
+          "count": 1,
+          "distance": 5023.35009765625,
+          "elevation_gain": 7.0,
+          "moving_time": 1489.239990234375
+        },
+        "2026-05-24": {
+          "activity_ids": [
+            "22993113995"
+          ],
+          "count": 1,
+          "distance": 5939.10986328125,
+          "elevation_gain": 75.0,
+          "moving_time": 2526.810028076172
+        },
+        "2026-06-06": {
+          "activity_ids": [
+            "23149359148"
+          ],
+          "count": 1,
+          "distance": 5917.3798828125,
+          "elevation_gain": 71.0,
+          "moving_time": 2149.300994873047
+        },
+        "2026-06-07": {
+          "activity_ids": [
+            "23160828194"
+          ],
+          "count": 1,
+          "distance": 3603.280029296875,
+          "elevation_gain": 42.0,
+          "moving_time": 1540.5019989013672
+        },
+        "2026-06-08": {
+          "activity_ids": [
+            "23173879650"
+          ],
+          "count": 1,
+          "distance": 6222.919921875,
+          "elevation_gain": 75.0,
+          "moving_time": 2524.2839965820312
+        },
+        "2026-06-14": {
+          "activity_ids": [
+            "23244376942"
+          ],
+          "count": 1,
+          "distance": 7086.10986328125,
+          "elevation_gain": 80.0,
+          "moving_time": 2810.5479736328125
+        },
+        "2026-06-15": {
+          "activity_ids": [
+            "23255884000"
+          ],
+          "count": 1,
+          "distance": 5941.97998046875,
+          "elevation_gain": 79.0,
+          "moving_time": 2495.8099975585938
+        },
+        "2026-06-20": {
+          "activity_ids": [
+            "23310356731"
+          ],
+          "count": 1,
+          "distance": 5017.8701171875,
+          "elevation_gain": 8.0,
+          "moving_time": 1553.822021484375
+        },
+        "2026-06-21": {
+          "activity_ids": [
+            "23326988718"
+          ],
+          "count": 1,
+          "distance": 5941.22021484375,
+          "elevation_gain": 75.0,
+          "moving_time": 2365.5700073242188
+        },
+        "2026-06-22": {
+          "activity_ids": [
+            "23338060766"
+          ],
+          "count": 1,
+          "distance": 6146.919921875,
+          "elevation_gain": 74.0,
+          "moving_time": 2444.834002494812
+        },
+        "2026-06-27": {
+          "activity_ids": [
+            "23389845275"
+          ],
+          "count": 1,
+          "distance": 5065.759765625,
+          "elevation_gain": 8.0,
+          "moving_time": 2310.4750061035156
+        },
+        "2026-06-28": {
+          "activity_ids": [
+            "23402457567"
+          ],
+          "count": 1,
+          "distance": 7038.2001953125,
+          "elevation_gain": 19.0,
+          "moving_time": 2486.9729919433594
+        },
+        "2026-06-29": {
+          "activity_ids": [
+            "23414632327"
+          ],
+          "count": 1,
+          "distance": 6009.6201171875,
+          "elevation_gain": 9.0,
+          "moving_time": 2152.4769897460938
+        },
+        "2026-07-04": {
+          "activity_ids": [
+            "23470554752"
+          ],
+          "count": 1,
+          "distance": 10113.33984375,
+          "elevation_gain": 24.0,
+          "moving_time": 3343.1180114746094
+        },
+        "2026-07-13": {
+          "activity_ids": [
+            "23579832937"
+          ],
+          "count": 1,
+          "distance": 6873.18994140625,
+          "elevation_gain": 87.0,
+          "moving_time": 2699.303009033203
+        },
+        "2026-07-14": {
+          "activity_ids": [
+            "23592392861"
+          ],
+          "count": 1,
+          "distance": 5931.60986328125,
+          "elevation_gain": 79.0,
+          "moving_time": 2374.4729919433594
+        },
+        "2026-07-18": {
+          "activity_ids": [
+            "23635103031"
+          ],
+          "count": 1,
+          "distance": 5015.3701171875,
+          "elevation_gain": 6.0,
+          "moving_time": 1515.7109985351562
+        },
+        "2026-07-19": {
+          "activity_ids": [
+            "23650154578"
+          ],
+          "count": 1,
+          "distance": 7191.8701171875,
+          "elevation_gain": 86.0,
+          "moving_time": 2819.4920043945312
+        },
+        "2026-07-20": {
+          "activity_ids": [
+            "23662836386"
+          ],
+          "count": 1,
+          "distance": 8753.51953125,
+          "elevation_gain": 94.0,
+          "moving_time": 3466.9299926757812
+        },
+        "2026-07-25": {
+          "activity_ids": [
+            "23719870610"
+          ],
+          "count": 1,
+          "distance": 5007.91015625,
+          "elevation_gain": 9.0,
+          "moving_time": 1481.7590026855469
+        },
+        "2026-07-30": {
+          "activity_ids": [
+            "23787424030"
+          ],
+          "count": 1,
+          "distance": 6226.31982421875,
+          "elevation_gain": 84.0,
+          "moving_time": 2465.2780151367188
+        },
+        "2026-07-31": {
+          "activity_ids": [
+            "23798699084"
+          ],
+          "count": 1,
+          "distance": 5929.25,
+          "elevation_gain": 78.0,
+          "moving_time": 2236.7730102539062
+        },
+        "2026-08-01": {
+          "activity_ids": [
+            "23805151564"
+          ],
+          "count": 1,
+          "distance": 5002.81005859375,
+          "elevation_gain": 4.0,
+          "moving_time": 1450.4419860839844
+        },
+        "2026-08-03": {
+          "activity_ids": [
+            "23834054060"
+          ],
+          "count": 1,
+          "distance": 6298.85986328125,
+          "elevation_gain": 75.0,
+          "moving_time": 2415.6689987182617
+        },
+        "2026-08-08": {
+          "activity_ids": [
+            "23892217868"
+          ],
+          "count": 1,
+          "distance": 5005.419921875,
+          "elevation_gain": 8.0,
+          "moving_time": 1475.4400024414062
+        },
+        "2026-08-09": {
+          "activity_ids": [
+            "23909191760"
+          ],
+          "count": 1,
+          "distance": 6499.08984375,
+          "elevation_gain": 78.0,
+          "moving_time": 2797.5140075683594
+        },
+        "2026-08-10": {
+          "activity_ids": [
+            "23921437189"
+          ],
+          "count": 1,
+          "distance": 8816.169921875,
+          "elevation_gain": 99.0,
+          "moving_time": 3632.050994873047
+        },
+        "2026-08-13": {
+          "activity_ids": [
+            "23959770924"
+          ],
+          "count": 1,
+          "distance": 5942.009765625,
+          "elevation_gain": 73.0,
+          "moving_time": 2387.3910217285156
+        },
+        "2026-08-15": {
+          "activity_ids": [
+            "23979018540"
+          ],
+          "count": 1,
+          "distance": 5014.41015625,
+          "elevation_gain": 12.39999994635582,
+          "moving_time": 1438.8269958496094
+        },
+        "2026-08-16": {
+          "activity_ids": [
+            "23993367214"
+          ],
+          "count": 1,
+          "distance": 9630.2197265625,
+          "elevation_gain": 108.0,
+          "moving_time": 3561.459991455078
+        },
+        "2026-08-20": {
+          "activity_ids": [
+            "24047151992"
+          ],
+          "count": 1,
+          "distance": 6836.52978515625,
+          "elevation_gain": 78.0,
+          "moving_time": 2541.990997314453
+        },
+        "2026-08-21": {
+          "activity_ids": [
+            "24058854454"
+          ],
+          "count": 1,
+          "distance": 5256.7900390625,
+          "elevation_gain": 61.0,
+          "moving_time": 1914.3849792480469
+        },
+        "2026-08-22": {
+          "activity_ids": [
+            "24065477358"
+          ],
+          "count": 1,
+          "distance": 5014.4599609375,
+          "elevation_gain": 7.0,
+          "moving_time": 1460.4809875488281
+        },
+        "2026-08-23": {
+          "activity_ids": [
+            "24082803563"
+          ],
+          "count": 1,
+          "distance": 10056.7802734375,
+          "elevation_gain": 112.0,
+          "moving_time": 3901.7019958496094
+        },
+        "2026-08-26": {
+          "activity_ids": [
+            "24121456209"
+          ],
+          "count": 1,
+          "distance": 3536.949951171875,
+          "elevation_gain": 26.0,
+          "moving_time": 1696.5289916992188
+        },
+        "2026-08-27": {
+          "activity_ids": [
+            "24134373236"
+          ],
+          "count": 1,
+          "distance": 6643.10986328125,
+          "elevation_gain": 71.0,
+          "moving_time": 2303.734001159668
+        },
+        "2026-08-29": {
+          "activity_ids": [
+            "24152898056"
+          ],
+          "count": 1,
+          "distance": 5016.8798828125,
+          "elevation_gain": 5.0,
+          "moving_time": 1435.0870361328125
+        },
+        "2026-08-30": {
+          "activity_ids": [
+            "24171188764"
+          ],
+          "count": 1,
+          "distance": 11978.3896484375,
+          "elevation_gain": 127.0,
+          "moving_time": 4686.5350341796875
+        },
+        "2026-08-31": {
+          "activity_ids": [
+            "24181887487"
+          ],
+          "count": 1,
+          "distance": 5947.10009765625,
+          "elevation_gain": 77.0,
+          "moving_time": 2332.498992919922
+        },
+        "2026-09-03": {
+          "activity_ids": [
+            "24220530118"
+          ],
+          "count": 1,
+          "distance": 7891.85009765625,
+          "elevation_gain": 78.0,
+          "moving_time": 2817.9230041503906
+        },
+        "2026-09-04": {
+          "activity_ids": [
+            "24233773049"
+          ],
+          "count": 1,
+          "distance": 5308.97998046875,
+          "elevation_gain": 66.0,
+          "moving_time": 2087.550018310547
+        },
+        "2026-09-05": {
+          "activity_ids": [
+            "24239646030"
+          ],
+          "count": 1,
+          "distance": 5017.47021484375,
+          "elevation_gain": 3.0,
+          "moving_time": 1431.5449829101562
+        },
+        "2026-10-03": {
+          "activity_ids": [
+            "24582951956"
+          ],
+          "count": 1,
+          "distance": 4974.580078125,
+          "elevation_gain": 4.0,
+          "moving_time": 1733.0879821777344
+        },
+        "2026-10-04": {
+          "activity_ids": [
+            "24600733236"
+          ],
+          "count": 1,
+          "distance": 8690.2197265625,
+          "elevation_gain": 21.0,
+          "moving_time": 3674.8809814453125
+        },
+        "2026-10-06": {
+          "activity_ids": [
+            "24624747873"
+          ],
+          "count": 1,
+          "distance": 5920.31982421875,
+          "elevation_gain": 71.0,
+          "moving_time": 2237.3179931640625
+        },
+        "2026-10-08": {
+          "activity_ids": [
+            "24648589699"
+          ],
+          "count": 1,
+          "distance": 5949.72021484375,
+          "elevation_gain": 75.0,
+          "moving_time": 2340.2019958496094
+        },
+        "2026-10-09": {
+          "activity_ids": [
+            "24661252227"
+          ],
+          "count": 1,
+          "distance": 5918.85986328125,
+          "elevation_gain": 74.0,
+          "moving_time": 2199.3580017089844
+        },
+        "2026-10-10": {
+          "activity_ids": [
+            "24667243276"
+          ],
+          "count": 1,
+          "distance": 4998.759765625,
+          "elevation_gain": 19.0,
+          "moving_time": 1662.4129943847656
+        },
+        "2026-10-13": {
+          "activity_ids": [
+            "24707021278"
+          ],
+          "count": 1,
+          "distance": 5938.9501953125,
+          "elevation_gain": 68.0,
+          "moving_time": 2404.1820068359375
+        },
+        "2026-10-14": {
+          "activity_ids": [
+            "24718830435"
+          ],
+          "count": 1,
+          "distance": 5956.0400390625,
+          "elevation_gain": 77.0,
+          "moving_time": 2451.425994873047
+        },
+        "2026-10-15": {
+          "activity_ids": [
+            "24730872795"
+          ],
+          "count": 1,
+          "distance": 5935.81982421875,
+          "elevation_gain": 75.0,
+          "moving_time": 2589.397003173828
+        },
+        "2026-10-16": {
+          "activity_ids": [
+            "24743334811"
+          ],
+          "count": 1,
+          "distance": 5955.60009765625,
+          "elevation_gain": 74.0,
+          "moving_time": 2322.019012451172
+        },
+        "2026-10-17": {
+          "activity_ids": [
+            "24749452266"
+          ],
+          "count": 1,
+          "distance": 5061.9599609375,
+          "elevation_gain": 81.0,
+          "moving_time": 1745.47900390625
+        },
+        "2026-10-19": {
+          "activity_ids": [
+            "24775940061"
+          ],
+          "count": 1,
+          "distance": 9071.6201171875,
+          "elevation_gain": 102.0,
+          "moving_time": 3445.406005859375
+        },
+        "2026-10-20": {
+          "activity_ids": [
+            "24787625279"
+          ],
+          "count": 1,
+          "distance": 10125.919921875,
+          "elevation_gain": 102.0,
+          "moving_time": 3525.458984375
+        },
+        "2026-10-22": {
+          "activity_ids": [
+            "24811354650"
+          ],
+          "count": 1,
+          "distance": 8196.1103515625,
+          "elevation_gain": 87.0,
+          "moving_time": 3197.2470092773438
+        },
+        "2026-10-24": {
+          "activity_ids": [
+            "24829337824"
+          ],
+          "count": 1,
+          "distance": 5001.169921875,
+          "elevation_gain": 58.0,
+          "moving_time": 1578.7760009765625
+        },
+        "2026-10-25": {
+          "activity_ids": [
+            "24844912017"
+          ],
+          "count": 1,
+          "distance": 6478.8798828125,
+          "elevation_gain": 80.0,
+          "moving_time": 2534.1200256347656
+        },
+        "2026-10-29": {
+          "activity_ids": [
+            "24891259256"
+          ],
+          "count": 1,
+          "distance": 4725.4501953125,
+          "elevation_gain": 52.0,
+          "moving_time": 1811.6990051269531
+        },
+        "2026-10-30": {
+          "activity_ids": [
+            "24903419354"
+          ],
+          "count": 1,
+          "distance": 6285.93994140625,
+          "elevation_gain": 68.0,
+          "moving_time": 2242.718017578125
+        },
+        "2026-10-31": {
+          "activity_ids": [
+            "24909537699"
+          ],
+          "count": 1,
+          "distance": 5025.66015625,
+          "elevation_gain": 23.0,
+          "moving_time": 1471.5429992675781
+        },
+        "2026-11-04": {
+          "activity_ids": [
+            "24961446097"
+          ],
+          "count": 1,
+          "distance": 5940.6201171875,
+          "elevation_gain": 70.0,
+          "moving_time": 2241.0780029296875
+        },
+        "2026-11-05": {
+          "activity_ids": [
+            "24973516042"
+          ],
+          "count": 1,
+          "distance": 7553.8798828125,
+          "elevation_gain": 93.0,
+          "moving_time": 3320.665008544922
+        },
+        "2026-11-07": {
+          "activity_ids": [
+            "24990840005"
+          ],
+          "count": 1,
+          "distance": 5021.35986328125,
+          "elevation_gain": 3.0,
+          "moving_time": 1446.1220092773438
+        },
+        "2026-11-10": {
+          "activity_ids": [
+            "25029431082"
+          ],
+          "count": 1,
+          "distance": 9315.9501953125,
+          "elevation_gain": 102.0,
+          "moving_time": 3599.177013397217
+        },
+        "2026-11-11": {
+          "activity_ids": [
+            "25041153544"
+          ],
+          "count": 1,
+          "distance": 5956.5498046875,
+          "elevation_gain": 76.0,
+          "moving_time": 2161.5880126953125
+        },
+        "2026-11-18": {
+          "activity_ids": [
+            "25118269213"
+          ],
+          "count": 1,
+          "distance": 10312.51953125,
+          "elevation_gain": 115.0,
+          "moving_time": 4108.518981933594
+        },
+        "2026-11-21": {
+          "activity_ids": [
+            "25145697234"
+          ],
+          "count": 1,
+          "distance": 5010.259765625,
+          "elevation_gain": 3.0,
+          "moving_time": 1403.5880126953125
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "25219418039"
+          ],
+          "count": 1,
+          "distance": 5023.81982421875,
+          "elevation_gain": 4.0,
+          "moving_time": 1631.3200073242188
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            "25243637403"
+          ],
+          "count": 1,
+          "distance": 5930.7099609375,
+          "elevation_gain": 78.0,
+          "moving_time": 2232.2249755859375
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "25293427891"
+          ],
+          "count": 1,
+          "distance": 5022.85986328125,
+          "elevation_gain": 7.0,
+          "moving_time": 1500.0989990234375
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "25341012363"
+          ],
+          "count": 1,
+          "distance": 7380.43994140625,
+          "elevation_gain": 84.0,
+          "moving_time": 2943.8509941101074
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "25351125370"
+          ],
+          "count": 1,
+          "distance": 5948.47021484375,
+          "elevation_gain": 75.0,
+          "moving_time": 2268.319023132324
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "25366466830"
+          ],
+          "count": 1,
+          "distance": 5016.740234375,
+          "elevation_gain": 10.0,
+          "moving_time": 1468.2269897460938
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "25381964267"
+          ],
+          "count": 1,
+          "distance": 5925.35009765625,
+          "elevation_gain": 73.0,
+          "moving_time": 2292.1910095214844
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "25422990403"
+          ],
+          "count": 1,
+          "distance": 9553.08984375,
+          "elevation_gain": 107.0,
+          "moving_time": 3615.5709838867188
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "25437711250"
+          ],
+          "count": 1,
+          "distance": 5023.7099609375,
+          "elevation_gain": 6.0,
+          "moving_time": 1855.3009948730469
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "25450967529"
+          ],
+          "count": 1,
+          "distance": 11449.330078125,
+          "elevation_gain": 129.0,
+          "moving_time": 4367.2860107421875
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "25497914194"
+          ],
+          "count": 1,
+          "distance": 2432.22998046875,
+          "elevation_gain": 22.0,
+          "moving_time": 883.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "25505058341"
+          ],
+          "count": 1,
+          "distance": 5009.18994140625,
+          "elevation_gain": 8.0,
+          "moving_time": 1671.4159851074219
+        }
+      },
+      "TrailRun": {
+        "2026-01-13": {
+          "activity_ids": [
+            "21530019609"
+          ],
+          "count": 1,
+          "distance": 9713.740234375,
+          "elevation_gain": 372.0,
+          "moving_time": 4325.646026611328
+        },
+        "2026-04-16": {
+          "activity_ids": [
+            "22543831043"
+          ],
+          "count": 1,
+          "distance": 9902.2998046875,
+          "elevation_gain": 396.0,
+          "moving_time": 4709.548004150391
+        },
+        "2026-05-24": {
+          "activity_ids": [
+            "22990621976"
+          ],
+          "count": 1,
+          "distance": 5381.169921875,
+          "elevation_gain": 111.0,
+          "moving_time": 3822.0
+        },
+        "2026-05-26": {
+          "activity_ids": [
+            "23015706778"
+          ],
+          "count": 1,
+          "distance": 10012.4697265625,
+          "elevation_gain": 379.0,
+          "moving_time": 4683.887969970703
+        },
+        "2026-06-23": {
+          "activity_ids": [
+            "23348075012"
+          ],
+          "count": 1,
+          "distance": 10055.2197265625,
+          "elevation_gain": 391.0,
+          "moving_time": 4436.7459716796875
+        },
+        "2026-06-30": {
+          "activity_ids": [
+            "23426005829"
+          ],
+          "count": 1,
+          "distance": 10038.6796875,
+          "elevation_gain": 383.0,
+          "moving_time": 4314.7349853515625
+        },
+        "2026-07-28": {
+          "activity_ids": [
+            "23759181589"
+          ],
+          "count": 1,
+          "distance": 10047.08984375,
+          "elevation_gain": 385.0,
+          "moving_time": 4470.509979248047
+        },
+        "2026-08-04": {
+          "activity_ids": [
+            "23845089308"
+          ],
+          "count": 1,
+          "distance": 10066.6298828125,
+          "elevation_gain": 378.0,
+          "moving_time": 4386.194000244141
+        },
+        "2026-08-11": {
+          "activity_ids": [
+            "23932285554"
+          ],
+          "count": 1,
+          "distance": 10060.5,
+          "elevation_gain": 377.0,
+          "moving_time": 4342.323028564453
+        },
+        "2026-08-18": {
+          "activity_ids": [
+            "24018991057"
+          ],
+          "count": 1,
+          "distance": 10063.0302734375,
+          "elevation_gain": 373.0,
+          "moving_time": 4503.357971191406
+        },
+        "2026-08-25": {
+          "activity_ids": [
+            "24106239335"
+          ],
+          "count": 1,
+          "distance": 10060.9501953125,
+          "elevation_gain": 374.0,
+          "moving_time": 4301.083984375
+        },
+        "2026-09-01": {
+          "activity_ids": [
+            "24192919924"
+          ],
+          "count": 1,
+          "distance": 10080.830078125,
+          "elevation_gain": 383.0,
+          "moving_time": 4304.824005126953
+        },
+        "2026-09-08": {
+          "activity_ids": [
+            "24280119555"
+          ],
+          "count": 1,
+          "distance": 10077.9697265625,
+          "elevation_gain": 391.0,
+          "moving_time": 4245.890960693359
+        },
+        "2026-10-27": {
+          "activity_ids": [
+            "24865499920"
+          ],
+          "count": 1,
+          "distance": 10158.419921875,
+          "elevation_gain": 388.0,
+          "moving_time": 4691.816009521484
+        },
+        "2026-11-01": {
+          "activity_ids": [
+            "24922180103"
+          ],
+          "count": 1,
+          "distance": 16166.5498046875,
+          "elevation_gain": 375.0,
+          "moving_time": 6808.217010498047
+        },
+        "2026-11-03": {
+          "activity_ids": [
+            "24947965828"
+          ],
+          "count": 1,
+          "distance": 10078.41015625,
+          "elevation_gain": 372.0,
+          "moving_time": 4292.971038818359
+        },
+        "2026-11-14": {
+          "activity_ids": [
+            "25069439590"
+          ],
+          "count": 1,
+          "distance": 5118.919921875,
+          "elevation_gain": 94.0,
+          "moving_time": 1686.7529907226562
+        },
+        "2026-11-24": {
+          "activity_ids": [
+            "25180770557"
+          ],
+          "count": 1,
+          "distance": 10091.73046875,
+          "elevation_gain": 379.0,
+          "moving_time": 4467.597991943359
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "25253132537"
+          ],
+          "count": 1,
+          "distance": 10076.3701171875,
+          "elevation_gain": 385.0,
+          "moving_time": 4489.721038818359
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "25317010625"
+          ],
+          "count": 1,
+          "distance": 10066.3203125,
+          "elevation_gain": 376.0,
+          "moving_time": 4895.7340087890625
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            "25399913951"
+          ],
+          "count": 1,
+          "distance": 10079.919921875,
+          "elevation_gain": 369.0,
+          "moving_time": 4625.743957519531
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "25469764622"
+          ],
+          "count": 1,
+          "distance": 10083.16015625,
+          "elevation_gain": 385.0,
+          "moving_time": 4309.592987060547
+        }
+      },
+      "Walk": {
+        "2026-01-19": {
+          "activity_ids": [
+            "21595176450"
+          ],
+          "count": 1,
+          "distance": 6041.009765625,
+          "elevation_gain": 81.0,
+          "moving_time": 3403.906005859375
+        },
+        "2026-01-22": {
+          "activity_ids": [
+            "21626926041"
+          ],
+          "count": 1,
+          "distance": 7564.9599609375,
+          "elevation_gain": 6.0,
+          "moving_time": 4977.489990234375
+        },
+        "2026-03-07": {
+          "activity_ids": [
+            "22085575244"
+          ],
+          "count": 1,
+          "distance": 5086.85986328125,
+          "elevation_gain": 11.0,
+          "moving_time": 3502.1920166015625
+        },
+        "2026-03-28": {
+          "activity_ids": [
+            "22322821175"
+          ],
+          "count": 1,
+          "distance": 4142.580078125,
+          "elevation_gain": 56.0,
+          "moving_time": 3100.0
+        },
+        "2026-08-24": {
+          "activity_ids": [
+            "24094775251"
+          ],
+          "count": 1,
+          "distance": 5978.25,
+          "elevation_gain": 76.0,
+          "moving_time": 3629.7080078125
+        },
+        "2026-09-21": {
+          "activity_ids": [
+            "24441250180"
+          ],
+          "count": 1,
+          "distance": 2846.889892578125,
+          "elevation_gain": 32.0,
+          "moving_time": 2345.0
+        },
+        "2026-09-23": {
+          "activity_ids": [
+            "24467419149"
+          ],
+          "count": 1,
+          "distance": 5959.31982421875,
+          "elevation_gain": 80.0,
+          "moving_time": 3700.2210083007812
+        },
+        "2026-11-22": {
+          "activity_ids": [
+            "25157105622"
+          ],
+          "count": 1,
+          "distance": 2473.070068359375,
+          "elevation_gain": 26.0,
+          "moving_time": 2234.0
+        }
+      },
+      "WeightTraining": {
+        "2026-10-15": {
+          "activity_ids": [
+            "24730526809"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 909.9719848632812
+        },
+        "2026-10-18": {
+          "activity_ids": [
+            "24762244171"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 540.0
+        },
+        "2026-10-22": {
+          "activity_ids": [
+            "24812617772"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 840.0
+        },
+        "2026-10-25": {
+          "activity_ids": [
+            "24844082569"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 810.0
+        },
+        "2026-10-29": {
+          "activity_ids": [
+            "24890837810"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 840.0
+        },
+        "2026-11-04": {
+          "activity_ids": [
+            "24962425587"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 540.0
+        },
+        "2026-11-11": {
+          "activity_ids": [
+            "25041779074"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 840.0
+        }
+      },
+      "kayaking_v2": {
+        "2026-09-27": {
+          "activity_ids": [
+            "24511392031"
+          ],
+          "count": 1,
+          "distance": 7833.93994140625,
+          "elevation_gain": 71.0,
+          "moving_time": 7398.0
+        },
+        "2026-10-04": {
+          "activity_ids": [
+            "24597278215"
+          ],
+          "count": 1,
+          "distance": 3820.81005859375,
+          "elevation_gain": 8.0,
+          "moving_time": 2998.0
+        }
+      }
+    }
+  },
+  "generated_at": "2026-12-27T02:46:48.820173+00:00",
+  "other_bucket": "OtherSports",
+  "repo": "antiKk/git-sweaty",
+  "source": "garmin",
+  "type_meta": {
+    "Hike": {
+      "accent": "#d6ff6b",
+      "label": "Hike"
+    },
+    "MountainBikeRide": {
+      "accent": "#f15bb5",
+      "label": "Mountain Bike Ride"
+    },
+    "Run": {
+      "accent": "#01cdfe",
+      "label": "Run"
+    },
+    "TrailRun": {
+      "accent": "#00bbf9",
+      "label": "Trail Run"
+    },
+    "Walk": {
+      "accent": "#d6ff6b",
+      "label": "Walk"
+    },
+    "WeightTraining": {
+      "accent": "#ff71ce",
+      "label": "Weight Training"
+    },
+    "breathwork": {
+      "accent": "#ffbe0b",
+      "label": "Breathwork"
+    },
+    "kayaking_v2": {
+      "accent": "#9b5de5",
+      "label": "Kayaking v2"
+    }
+  },
+  "types": [
+    "Hike",
+    "MountainBikeRide",
+    "Run",
+    "TrailRun",
+    "Walk",
+    "WeightTraining",
+    "kayaking_v2",
+    "breathwork"
+  ],
+  "units": {
+    "distance": "km",
+    "elevation": "m"
+  },
+  "week_start": "sunday",
+  "years": [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ]
+}
