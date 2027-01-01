@@ -5198,5 +5198,18 @@
     "start_date_local": "2026-12-27T19:32:46",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 5009.85009765625,
+    "elevation_gain": 9.0,
+    "id": "25571476030",
+    "moving_time": 1507.9440002441406,
+    "name": "Paradise Point Parkrun",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2027-01-01T07:00:24",
+    "type": "Run",
+    "year": 2027
   }
 ]

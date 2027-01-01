@@ -3599,6 +3599,15 @@
       "type": "Run",
       "url": "https://connect.garmin.com/modern/activity/25519352206",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 7,
+      "name": "Paradise Point Parkrun",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25571476030",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -7087,9 +7096,22 @@
           "moving_time": 2998.0
         }
       }
+    },
+    "2027": {
+      "Run": {
+        "2027-01-01": {
+          "activity_ids": [
+            "25571476030"
+          ],
+          "count": 1,
+          "distance": 5009.85009765625,
+          "elevation_gain": 9.0,
+          "moving_time": 1507.9440002441406
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:15:27.406360+00:00",
+  "generated_at": "2027-01-01T21:38:12.228588+00:00",
   "other_bucket": "OtherSports",
   "repo": "antiKk/git-sweaty",
   "source": "garmin",
@@ -7157,6 +7179,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
